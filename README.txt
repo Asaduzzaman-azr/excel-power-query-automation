@@ -1,0 +1,2 @@
+Portfolio Case 02 - Fictional data
+Open Excel_Power_Query_Connected.xlsx in desktop Excel, Data > Queries & Connections. StageSales, CleanSales, and QualityLog are real queries. Baseline, append/Refresh All and rollback passed native Excel, see Native_Excel_Validation.json. The initial unconnected template snapshot is historical; the connected workbook is authoritative. To rebuild a separate connected file, run Activate Power Query.ps1 from this directory in an approved Windows PowerShell workflow. No source company data.

@@ -1,0 +1,1830 @@
+Invoice ID,Invoice Date,Region,Channel,Product Code,Quantity,Unit Price,Discount Rate,Returned Qty,Status
+INV-10001,2026-01-19, EAST , retail, p101 ,94,5.5,0.03,0,Cancelled
+INV-10002,2026-01-16,North,Retail,P201,92,2.8,0.08,0,Delivered
+INV-10003,2026-01-22,South,Retail,P202,109,4.6,0.08,0,Delivered
+INV-10004,2026-01-14,East,Retail,P301,78,4.4,0,2,Delivered
+INV-10005,2026-01-03,West,Retail,P202,39,4.6,0.08,0,Delivered
+INV-10006,2026-01-14,North,Retail,P101,106,5.5,0,1,Delivered
+INV-10007,2026-01-23,East,Retail,P103,93,6.2,0,4,Delivered
+INV-10008,2026-01-23,East,Wholesale,P203,70,3.7,0.08,4,Delivered
+INV-10009,2026-01-27,South,Retail,P203,78,3.7,0.05,2,Delivered
+INV-10010,2026-01-23,South,Wholesale,P101,148,5.5,0.03,0,Delivered
+INV-10011,2026-01-06,East,Online,P103,80,6.2,0,2,Delivered
+INV-10012,2026-01-13,West,Retail,P202,74,4.6,0.03,0,Delivered
+INV-10013,2026-01-24,South,Online,P203,39,3.7,0.03,2,Delivered
+INV-10014,2026-01-14,South,Online,P301,103,4.4,0.03,4,Delivered
+INV-10015,2026-01-23, NORTH ,Wholesale,P302,108,4.5,0.05,2,Delivered
+INV-10016,2026-01-18,South,Wholesale,P202,182,4.6,0.03,0,Delivered
+INV-10017,2026-01-17,East,Wholesale,P301,110,4.4,0.08,2,Delivered
+INV-10018,2026-01-03,North, retail,P202,16,4.6,0,0,Delivered
+INV-10019,2026-01-06,South,Retail,P202,40,4.6,0.05,0,Delivered
+INV-10020,2026-01-01,North,Retail, p101 ,38,5.5,0,0,Delivered
+INV-10021,2026-01-23,South,Online,P302,37,4.5,0.08,0,Delivered
+INV-10022,2026-01-02,North,Retail,P102,101,6.8,0,2,Delivered
+INV-10023,2026-01-08,East,Retail,P203,41,3.7,0.03,1,Delivered
+INV-10024,2026-01-01,North,Retail,P203,12,3.7,0.03,0,Delivered
+INV-10025,2026-01-27,North,Wholesale,P301,194,4.4,0,1,Delivered
+INV-10026,2026-01-08,South,Retail,P201,28,2.8,0.05,0,Delivered
+INV-10027,2026-01-11,North,Retail,P301,57,4.4,0.08,0,Delivered
+INV-10028,2026-01-13,East,Online,P103,76,6.2,0,6,Delivered
+INV-10029,2026-01-23, NORTH ,Retail,P103,43,6.2,0.03,0,Delivered
+INV-10030,2026-01-21,West,Wholesale,P302,136,4.5,0.08,0,Delivered
+INV-10031,2026-01-14,North,Wholesale,P302,56,4.5,0.08,0,Delivered
+INV-10032,2026-01-11,East,Retail,P102,40,6.8,0.08,4,Delivered
+INV-10033,2026-01-27,West,Wholesale,P201,190,2.8,0,1,Delivered
+INV-10034,2026-01-10,South,Retail,P301,86,4.4,0,0,Delivered
+INV-10035,2026-01-19,North, retail,P103,29,6.2,0.05,0,Delivered
+INV-10036,2026-01-22,West,Retail,P202,97,4.6,0,6,Delivered
+INV-10037,2026-01-01,East,Online,P201,48,2.8,0.05,1,Delivered
+INV-10038,2026-01-16,East,Online,P103,107,6.2,0.08,0,Delivered
+INV-10039,2026-01-09,West,Retail, p302 ,103,4.5,0,2,Delivered
+INV-10040,2026-01-16,North,Retail,P202,19,4.6,0,1,Delivered
+INV-10041,2026-01-25,West,Retail,P302,35,4.5,0,6,Delivered
+INV-10042,2026-01-20,South,Retail,P303,48,3.9,0.03,2,Delivered
+INV-10043,2026-01-24, EAST ,Retail,P103,106,6.2,0.05,2,Delivered
+INV-10044,2026-01-10,East,Retail,P102,86,6.8,0.08,0,Delivered
+INV-10045,2026-01-14,East,Retail,P303,37,3.9,0.03,6,Delivered
+INV-10046,2026-01-17,South,Wholesale,P301,202,4.4,0.05,0,Delivered
+INV-10047,2026-01-13,North,Wholesale,P302,24,4.5,0,6,Delivered
+INV-10048,2026-01-05,North,Wholesale,P203,100,3.7,0,4,Delivered
+INV-10049,2026-01-14,North,Online,P203,60,3.7,0.08,1,Delivered
+INV-10050,2026-01-24,East,Online,P301,21,4.4,0.08,0,Delivered
+INV-10051,2026-01-21,North,Online,P202,88,4.6,0.03,0,Delivered
+INV-10052,2026-01-22,East, retail,P202,26,4.6,0,4,Delivered
+INV-10053,2026-01-11,East,Wholesale,P303,154,3.9,0.08,1,Delivered
+INV-10054,2026-01-20,East,Retail,P201,80,2.8,0.03,1,Delivered
+INV-10055,2026-01-22,North,Online,P202,91,4.6,0.08,0,Delivered
+INV-10056,2026-01-12,East,Online,P301,27,4.4,0.03,1,Delivered
+INV-10057,2026-01-12, WEST ,Wholesale,P303,182,3.9,0.05,4,Delivered
+INV-10058,2026-01-02,East,Retail, p102 ,100,6.8,0.08,2,Delivered
+INV-10059,2026-01-11,North,Online,P101,79,5.5,0,0,Delivered
+INV-10060,2026-01-26,South,Retail,P203,33,3.7,0.03,4,Delivered
+INV-10061,2026-01-27,West,Retail,P301,57,4.4,0.08,1,Delivered
+INV-10062,2026-01-17,South,Online,P102,26,6.8,0.03,4,Delivered
+INV-10063,2026-01-04,South,Retail,P201,29,2.8,0,4,Delivered
+INV-10064,2026-01-15,East,Retail,P301,83,4.4,0.03,0,Delivered
+INV-10065,2026-01-02,South,Wholesale,P103,62,6.2,0.05,4,Delivered
+INV-10066,2026-01-05,East,Retail,P303,91,3.9,0,0,Delivered
+INV-10067,2026-01-15,South,Retail,P301,40,4.4,0.05,0,Delivered
+INV-10068,2026-01-20,East,Retail,P203,63,3.7,0,4,Delivered
+INV-10069,2026-01-15,West, online,P303,110,3.9,0,0,Delivered
+INV-10070,2026-01-06,West,Retail,P203,97,3.7,0,0,Delivered
+INV-10071,2026-01-03, EAST ,Online,P101,70,5.5,0.03,1,Delivered
+INV-10072,2026-01-08,North,Retail,P201,18,2.8,0.03,0,Delivered
+INV-10073,2026-01-08,South,Wholesale,P303,216,3.9,0.03,2,Delivered
+INV-10074,2026-01-28,North,Wholesale,P302,128,4.5,0.03,4,Delivered
+INV-10075,2026-01-10,North,Retail,P303,82,3.9,0.08,0,Delivered
+INV-10076,2026-01-11,South,Wholesale,P102,46,6.8,0.05,0,Delivered
+INV-10077,2026-01-25,South,Wholesale, p201 ,212,2.8,0,0,Delivered
+INV-10078,2026-01-08,South,Retail,P301,64,4.4,0,6,Delivered
+INV-10079,2026-01-11,North,Wholesale,P302,108,4.5,0.08,0,Delivered
+INV-10080,2026-01-12,North,Retail,P103,16,6.2,0.05,2,Delivered
+INV-10081,2026-01-08,North,Retail,P202,69,4.6,0.08,1,Delivered
+INV-10082,2026-01-24,East,Retail,P102,32,6.8,0.05,1,Delivered
+INV-10083,2026-01-27,East,Retail,P301,46,4.4,0.08,2,Delivered
+INV-10084,2026-01-17,East,Retail,P302,69,4.5,0.08,1,Delivered
+INV-10085,2026-01-09, NORTH ,Online,P103,15,6.2,0.03,2,Delivered
+INV-10086,2026-01-13,South, retail,P203,110,3.7,0.03,4,Delivered
+INV-10087,2026-01-21,West,Retail,P202,42,4.6,0.08,0,Delivered
+INV-10088,2026-01-07,South,Retail,P201,23,2.8,0,0,Delivered
+INV-10089,2026-01-01,North,Online,P203,38,3.7,0,0,Delivered
+INV-10090,2026-01-08,South,Wholesale,P301,120,4.4,0,0,Delivered
+INV-10091,2026-01-17,North,Online,P101,30,5.5,0,0,Delivered
+INV-10092,2026-01-17,North,Wholesale,P201,218,2.8,0.03,0,Delivered
+INV-10093,2026-01-16,North,Retail,P301,106,4.4,0.03,6,Delivered
+INV-10094,2026-01-02,East,Retail,P101,104,5.5,0.08,4,Delivered
+INV-10095,2026-01-11,South,Wholesale,P102,50,6.8,0.03,0,Delivered
+INV-10096,2026-01-10,North,Retail, p203 ,30,3.7,0.08,0,Delivered
+INV-10097,2026-01-13,East,Online,P101,89,5.5,0,4,Delivered
+INV-10098,2026-01-13,East,Wholesale,P203,220,3.7,0.08,0,Delivered
+INV-10099,2026-01-28, WEST ,Retail,P301,18,4.4,0.05,4,Delivered
+INV-10100,2026-01-20,North,Retail,P202,62,4.6,0.05,1,Delivered
+INV-10101,2026-01-06,West,Retail,P301,69,4.4,0.03,0,Delivered
+INV-10102,2026-01-02,South,Retail,P101,25,5.5,0.08,1,Delivered
+INV-10103,2026-01-10,South, retail,P201,29,2.8,0.08,2,Delivered
+INV-10104,2026-01-05,North,Online,P202,52,4.6,0,1,Delivered
+INV-10105,2026-01-28,North,Online,P101,50,5.5,0,1,Delivered
+INV-10106,2026-01-02,West,Retail,P302,55,4.5,0,0,Delivered
+INV-10107,2026-01-24,North,Retail,P302,45,4.5,0.05,0,Delivered
+INV-10108,2026-01-21,South,Wholesale,P203,158,3.7,0,2,Delivered
+INV-10109,2026-01-14,South,Retail,P303,59,3.9,0.05,0,Delivered
+INV-10110,2026-01-09,East,Online,P202,87,4.6,0.05,0,Delivered
+INV-10111,2026-01-04,West,Retail,P103,42,6.2,0.08,0,Delivered
+INV-10112,2026-01-18,North,Retail,P202,63,4.6,0.03,2,Delivered
+INV-10113,2026-01-11, WEST ,Wholesale,P301,218,4.4,0.08,1,Delivered
+INV-10114,2026-01-22,East,Online,P102,13,6.8,0.03,0,Delivered
+INV-10115,2026-01-11,North,Retail, p101 ,58,5.5,0.03,1,Delivered
+INV-10116,2026-01-17,South,Retail,P203,43,3.7,0.08,0,Delivered
+INV-10117,2026-01-02,South,Retail,P103,66,6.2,0.05,0,Delivered
+INV-10118,2026-01-15,East,Retail,P201,94,2.8,0.03,4,Delivered
+INV-10119,2026-01-25,East,Wholesale,P201,194,2.8,0.05,0,Delivered
+INV-10120,2026-01-16,West, retail,P102,30,6.8,0.03,1,Delivered
+INV-10121,2026-01-23,East,Retail,P301,58,4.4,0.08,1,Delivered
+INV-10122,2026-01-25,East,Wholesale,P102,64,6.8,0.03,0,Delivered
+INV-10123,2026-01-25,East,Online,P203,76,3.7,0,1,Delivered
+INV-10124,2026-01-15,North,Retail,P102,68,6.8,0.05,0,Cancelled
+INV-10125,2026-01-04,East,Retail,P201,47,2.8,0.05,2,Delivered
+INV-10126,2026-01-13,South,Retail,P302,22,4.5,0,1,Delivered
+INV-10127,2026-01-07, SOUTH ,Retail,P302,66,4.5,0.05,0,Delivered
+INV-10128,2026-01-05,East,Retail,P202,49,4.6,0,0,Delivered
+INV-10129,2026-01-12,West,Wholesale,P303,64,3.9,0,1,Delivered
+INV-10130,2026-01-11,East,Retail,P102,91,6.8,0.03,4,Delivered
+INV-10131,2026-01-14,North,Wholesale,P203,36,3.7,0.05,0,Delivered
+INV-10132,2026-01-24,East,Wholesale,P303,198,3.9,0.05,0,Delivered
+INV-10133,2026-01-28,West,Retail,P301,47,4.4,0,2,Delivered
+INV-10134,2026-01-08,West,Wholesale, p203 ,36,3.7,0.08,0,Delivered
+INV-10135,2026-01-10,North,Retail,P101,63,5.5,0.08,0,Delivered
+INV-10136,2026-01-11,South,Online,P202,30,4.6,0.05,2,Delivered
+INV-10137,2026-01-15,North, retail,P301,70,4.4,0.08,0,Delivered
+INV-10138,2026-01-12,West,Wholesale,P101,120,5.5,0.03,1,Delivered
+INV-10139,2026-01-17,West,Retail,P202,90,4.6,0.03,0,Delivered
+INV-10140,2026-01-04,North,Wholesale,P101,152,5.5,0,0,Delivered
+INV-10141,2026-01-27, WEST ,Wholesale,P303,122,3.9,0.08,0,Delivered
+INV-10142,2026-01-13,East,Retail,P203,24,3.7,0.03,1,Delivered
+INV-10143,2026-01-08,East,Retail,P301,72,4.4,0.05,0,Delivered
+INV-10144,2026-01-19,West,Retail,P203,64,3.7,0.08,1,Delivered
+INV-10145,2026-01-05,South,Retail,P301,74,4.4,0.05,4,Delivered
+INV-10146,2026-01-10,West,Retail,P302,20,4.5,0.05,1,Delivered
+INV-10147,2026-01-19,North,Wholesale,P201,104,2.8,0.08,1,Delivered
+INV-10148,2026-01-11,West,Wholesale,P301,168,4.4,0,1,Delivered
+INV-10149,2026-01-27,West,Wholesale,P103,52,6.2,0,0,Delivered
+INV-10150,2026-01-19,North,Retail,P203,39,3.7,0.05,0,Delivered
+INV-10151,2026-02-27,South,Wholesale,P103,186,6.2,0,0,Delivered
+INV-10152,2026-02-13,West,Retail,P101,22,5.5,0,2,Delivered
+INV-10153,2026-02-20,South,Retail, p102 ,36,6.8,0.08,2,Delivered
+INV-10154,2026-02-04,East, retail,P303,66,3.9,0.03,0,Delivered
+INV-10155,2026-02-15, NORTH ,Retail,P201,13,2.8,0,1,Delivered
+INV-10156,2026-02-02,South,Retail,P301,13,4.4,0.08,0,Delivered
+INV-10157,2026-02-04,North,Wholesale,P201,132,2.8,0.03,0,Delivered
+INV-10158,2026-02-09,North,Online,P102,19,6.8,0.08,0,Delivered
+INV-10159,2026-02-18,West,Retail,P203,91,3.7,0.05,1,Delivered
+INV-10160,2026-02-04,East,Online,P301,45,4.4,0.08,0,Delivered
+INV-10161,2026-02-22,South,Online,P102,26,6.8,0.03,1,Delivered
+INV-10162,2026-02-01,South,Wholesale,P102,130,6.8,0.08,2,Delivered
+INV-10163,2026-02-20,South,Wholesale,P203,40,3.7,0.03,4,Delivered
+INV-10164,2026-02-14,East,Wholesale,P203,208,3.7,0,0,Delivered
+INV-10165,2026-02-02,North,Online,P201,21,2.8,0,0,Delivered
+INV-10166,2026-02-25,South,Online,P302,94,4.5,0.08,0,Delivered
+INV-10167,2026-02-10,West,Retail,P201,74,2.8,0.08,4,Delivered
+INV-10168,2026-02-26,West,Wholesale,P101,102,5.5,0,0,Delivered
+INV-10169,2026-02-06, SOUTH ,Retail,P203,80,3.7,0.08,4,Delivered
+INV-10170,2026-02-08,North,Wholesale,P202,88,4.6,0,4,Delivered
+INV-10171,2026-02-27,North, online,P201,52,2.8,0.08,4,Delivered
+INV-10172,2026-02-15,North,Retail, p102 ,70,6.8,0.08,2,Delivered
+INV-10173,2026-02-20,South,Wholesale,P203,180,3.7,0.08,4,Delivered
+INV-10174,2026-02-04,North,Wholesale,P103,102,6.2,0.05,2,Delivered
+INV-10175,2026-02-25,East,Retail,P302,13,4.5,0.08,6,Delivered
+INV-10176,2026-02-27,East,Online,P303,70,3.9,0.08,0,Delivered
+INV-10177,2026-02-09,East,Retail,P303,94,3.9,0,1,Delivered
+INV-10178,2026-02-03,West,Online,P103,56,6.2,0.08,1,Delivered
+INV-10179,2026-02-14,South,Retail,P201,81,2.8,0.03,6,Delivered
+INV-10180,2026-02-28,East,Retail,P303,61,3.9,0.03,2,Delivered
+INV-10181,2026-02-21,South,Online,P201,99,2.8,0.08,0,Delivered
+INV-10182,2026-02-02,East,Wholesale,P102,178,6.8,0,4,Delivered
+INV-10183,2026-02-07, EAST ,Online,P201,12,2.8,0,2,Delivered
+INV-10184,2026-02-18,East,Online,P103,49,6.2,0.03,0,Delivered
+INV-10185,2026-02-23,South,Retail,P301,22,4.4,0.05,1,Delivered
+INV-10186,2026-02-01,East,Online,P303,60,3.9,0.05,1,Delivered
+INV-10187,2026-02-09,North,Retail,P203,63,3.7,0.03,4,Delivered
+INV-10188,2026-02-05,East, retail,P101,20,5.5,0.05,0,Delivered
+INV-10189,2026-02-25,North,Retail,P202,93,4.6,0.05,0,Delivered
+INV-10190,2026-02-16,East,Retail,P203,74,3.7,0.05,2,Delivered
+INV-10191,2026-02-13,East,Wholesale, p303 ,80,3.9,0.05,0,Delivered
+INV-10192,2026-02-25,West,Retail,P102,77,6.8,0.08,2,Delivered
+INV-10193,2026-02-27,North,Wholesale,P101,162,5.5,0.08,6,Delivered
+INV-10194,2026-02-18,East,Wholesale,P201,200,2.8,0.03,1,Delivered
+INV-10195,2026-02-21,East,Retail,P103,56,6.2,0.05,2,Delivered
+INV-10196,2026-02-13,East,Wholesale,P301,86,4.4,0.08,1,Delivered
+INV-10197,2026-02-16, WEST ,Wholesale,P101,206,5.5,0.08,4,Delivered
+INV-10198,2026-02-27,South,Retail,P303,100,3.9,0.08,1,Delivered
+INV-10199,2026-02-07,South,Online,P201,106,2.8,0.08,2,Delivered
+INV-10200,2026-02-02,North,Retail,P303,106,3.9,0.03,0,Delivered
+INV-10201,2026-02-07,South,Retail,P101,37,5.5,0.08,0,Delivered
+INV-10202,2026-02-13,West,Retail,P302,51,4.5,0.08,1,Delivered
+INV-10203,2026-02-01,East,Online,P301,94,4.4,0.03,0,Delivered
+INV-10204,2026-02-26,South,Retail,P202,100,4.6,0,1,Delivered
+INV-10205,2026-02-14,West, wholesale,P203,76,3.7,0,1,Delivered
+INV-10206,2026-02-25,South,Retail,P303,83,3.9,0.03,1,Delivered
+INV-10207,2026-02-10,South,Retail,P202,62,4.6,0.05,0,Delivered
+INV-10208,2026-02-18,South,Online,P102,100,6.8,0.05,2,Delivered
+INV-10209,2026-02-10,North,Wholesale,P101,68,5.5,0.08,4,Delivered
+INV-10210,2026-02-03,North,Wholesale, p303 ,92,3.9,0.05,6,Delivered
+INV-10211,2026-02-23, WEST ,Retail,P201,42,2.8,0.08,0,Delivered
+INV-10212,2026-02-23,North,Wholesale,P303,74,3.9,0.05,2,Delivered
+INV-10213,2026-02-19,West,Retail,P302,81,4.5,0.05,2,Delivered
+INV-10214,2026-02-23,North,Wholesale,P301,80,4.4,0,0,Delivered
+INV-10215,2026-02-03,East,Wholesale,P302,194,4.5,0,0,Delivered
+INV-10216,2026-02-07,South,Wholesale,P302,150,4.5,0,0,Delivered
+INV-10217,2026-02-19,South,Wholesale,P201,38,2.8,0.05,4,Delivered
+INV-10218,2026-02-02,North,Retail,P203,59,3.7,0,0,Delivered
+INV-10219,2026-02-19,North,Retail,P102,73,6.8,0.08,1,Delivered
+INV-10220,2026-02-27,East,Wholesale,P102,198,6.8,0.03,2,Delivered
+INV-10221,2026-02-16,South,Online,P202,88,4.6,0.03,1,Delivered
+INV-10222,2026-02-27,North, online,P301,66,4.4,0.05,0,Delivered
+INV-10223,2026-02-25,North,Retail,P102,82,6.8,0.08,2,Delivered
+INV-10224,2026-02-21,North,Retail,P303,67,3.9,0.05,0,Delivered
+INV-10225,2026-02-25, WEST ,Wholesale,P103,126,6.2,0.03,0,Delivered
+INV-10226,2026-02-25,North,Retail,P103,79,6.2,0,4,Delivered
+INV-10227,2026-02-07,West,Online,P303,43,3.9,0.03,0,Delivered
+INV-10228,2026-02-04,North,Retail,P202,16,4.6,0.05,0,Delivered
+INV-10229,2026-02-01,West,Retail, p102 ,80,6.8,0.08,0,Delivered
+INV-10230,2026-02-23,North,Retail,P301,60,4.4,0.05,4,Delivered
+INV-10231,2026-02-11,West,Online,P203,75,3.7,0.05,0,Delivered
+INV-10232,2026-02-06,North,Wholesale,P203,166,3.7,0.05,2,Delivered
+INV-10233,2026-02-17,South,Retail,P303,94,3.9,0,0,Delivered
+INV-10234,2026-02-14,North,Online,P202,80,4.6,0.03,0,Delivered
+INV-10235,2026-02-27,North,Retail,P102,30,6.8,0.03,2,Delivered
+INV-10236,2026-02-25,North,Retail,P203,22,3.7,0.03,6,Delivered
+INV-10237,2026-02-10,South,Retail,P202,104,4.6,0,1,Delivered
+INV-10238,2026-02-17,South,Retail,P203,85,3.7,0,0,Delivered
+INV-10239,2026-02-10, NORTH , wholesale,P301,216,4.4,0.05,1,Delivered
+INV-10240,2026-02-16,North,Retail,P203,13,3.7,0.03,4,Delivered
+INV-10241,2026-02-08,East,Retail,P303,32,3.9,0.08,0,Delivered
+INV-10242,2026-02-09,West,Retail,P201,30,2.8,0.05,2,Delivered
+INV-10243,2026-02-08,West,Wholesale,P203,130,3.7,0.05,2,Delivered
+INV-10244,2026-02-15,West,Online,P203,62,3.7,0.05,1,Delivered
+INV-10245,2026-02-04,North,Wholesale,P301,196,4.4,0.03,1,Delivered
+INV-10246,2026-02-13,East,Retail,P301,89,4.4,0.05,0,Delivered
+INV-10247,2026-02-18,East,Retail,P303,46,3.9,0.03,0,Cancelled
+INV-10248,2026-02-22,North,Retail, p303 ,101,3.9,0.05,1,Delivered
+INV-10249,2026-02-09,West,Retail,P101,72,5.5,0.05,0,Delivered
+INV-10250,2026-02-04,West,Retail,P103,32,6.2,0.08,0,Delivered
+INV-10251,2026-02-08,North,Online,P102,49,6.8,0,1,Delivered
+INV-10252,2026-02-14,East,Retail,P303,66,3.9,0.03,0,Delivered
+INV-10253,2026-02-25, EAST ,Retail,P201,73,2.8,0.03,0,Delivered
+INV-10254,2026-02-28,West,Wholesale,P302,154,4.5,0,1,Delivered
+INV-10255,2026-02-06,North,Online,P103,36,6.2,0.08,2,Delivered
+INV-10256,2026-02-05,North, wholesale,P302,74,4.5,0.03,4,Delivered
+INV-10257,2026-02-06,West,Retail,P101,82,5.5,0.08,0,Delivered
+INV-10258,2026-02-12,East,Wholesale,P203,220,3.7,0.03,0,Delivered
+INV-10259,2026-02-07,North,Online,P302,34,4.5,0,0,Delivered
+INV-10260,2026-02-03,East,Retail,P202,106,4.6,0.05,0,Delivered
+INV-10261,2026-02-27,West,Online,P102,68,6.8,0.05,1,Delivered
+INV-10262,2026-02-22,South,Retail,P201,47,2.8,0.08,0,Delivered
+INV-10263,2026-02-12,South,Wholesale,P202,30,4.6,0.05,0,Delivered
+INV-10264,2026-02-28,East,Retail,P303,48,3.9,0,2,Delivered
+INV-10265,2026-02-05,North,Retail,P103,18,6.2,0.08,0,Delivered
+INV-10266,2026-02-18,North,Wholesale,P202,204,4.6,0.08,0,Delivered
+INV-10267,2026-02-16, EAST ,Online, p202 ,33,4.6,0.08,4,Delivered
+INV-10268,2026-02-18,West,Retail,P203,39,3.7,0,0,Delivered
+INV-10269,2026-02-22,East,Wholesale,P302,116,4.5,0.05,1,Delivered
+INV-10270,2026-02-01,West,Online,P103,41,6.2,0.08,0,Delivered
+INV-10271,2026-02-19,West,Retail,P302,60,4.5,0.05,0,Delivered
+INV-10272,2026-02-14,West,Wholesale,P303,66,3.9,0.05,4,Delivered
+INV-10273,2026-02-15,East, retail,P103,48,6.2,0.05,0,Delivered
+INV-10274,2026-02-15,East,Retail,P302,59,4.5,0.03,0,Delivered
+INV-10275,2026-02-01,South,Retail,P101,87,5.5,0.05,2,Delivered
+INV-10276,2026-02-08,South,Online,P101,67,5.5,0.03,0,Delivered
+INV-10277,2026-02-21,South,Retail,P303,32,3.9,0.05,2,Delivered
+INV-10278,2026-02-04,North,Retail,P303,90,3.9,0.03,0,Delivered
+INV-10279,2026-02-14,South,Retail,P201,83,2.8,0.05,1,Delivered
+INV-10280,2026-02-28,North,Wholesale,P303,58,3.9,0.08,4,Delivered
+INV-10281,2026-02-27, NORTH ,Retail,P301,97,4.4,0.05,1,Delivered
+INV-10282,2026-02-17,East,Online,P101,28,5.5,0,2,Delivered
+INV-10283,2026-02-23,North,Retail,P203,79,3.7,0.08,1,Delivered
+INV-10284,2026-02-15,North,Retail,P203,51,3.7,0.08,1,Delivered
+INV-10285,2026-02-04,South,Online,P102,109,6.8,0,1,Delivered
+INV-10286,2026-02-15,East,Wholesale, p301 ,52,4.4,0.03,0,Delivered
+INV-10287,2026-02-14,North,Wholesale,P301,172,4.4,0.05,1,Delivered
+INV-10288,2026-02-01,West,Retail,P303,35,3.9,0,1,Delivered
+INV-10289,2026-02-23,North,Retail,P101,39,5.5,0.05,0,Delivered
+INV-10290,2026-02-24,West, retail,P203,94,3.7,0.05,1,Delivered
+INV-10291,2026-02-06,East,Retail,P103,41,6.2,0.03,0,Delivered
+INV-10292,2026-02-20,North,Online,P301,90,4.4,0.03,1,Delivered
+INV-10293,2026-02-18,North,Retail,P102,60,6.8,0.03,1,Delivered
+INV-10294,2026-02-15,North,Wholesale,P101,30,5.5,0.03,0,Delivered
+INV-10295,2026-02-01, SOUTH ,Retail,P301,47,4.4,0.03,0,Delivered
+INV-10296,2026-02-08,North,Wholesale,P303,174,3.9,0.03,4,Delivered
+INV-10297,2026-02-11,North,Online,P201,109,2.8,0,0,Delivered
+INV-10298,2026-02-04,North,Retail,P102,92,6.8,0.03,2,Delivered
+INV-10299,2026-02-25,East,Retail,P202,16,4.6,0.08,1,Delivered
+INV-10300,2026-02-19,North,Retail,P303,109,3.9,0,1,Delivered
+INV-10301,2026-03-13,East,Retail,P203,48,3.7,0.08,2,Delivered
+INV-10302,2026-03-10,West,Wholesale,P203,178,3.7,0.05,0,Delivered
+INV-10303,2026-03-02,North,Online,P303,69,3.9,0.03,0,Delivered
+INV-10304,2026-03-12,South,Retail,P203,84,3.7,0.08,0,Delivered
+INV-10305,2026-03-06,East,Retail, p102 ,92,6.8,0,2,Delivered
+INV-10306,2026-03-10,South,Wholesale,P303,184,3.9,0,2,Delivered
+INV-10307,2026-03-23,West, retail,P203,59,3.7,0,0,Delivered
+INV-10308,2026-03-15,West,Wholesale,P102,212,6.8,0.03,0,Delivered
+INV-10309,2026-03-03, EAST ,Wholesale,P202,70,4.6,0.03,6,Delivered
+INV-10310,2026-03-15,South,Retail,P103,108,6.2,0.05,2,Delivered
+INV-10311,2026-03-12,West,Retail,P202,27,4.6,0,0,Delivered
+INV-10312,2026-03-16,South,Retail,P103,62,6.2,0.05,0,Delivered
+INV-10313,2026-03-27,South,Online,P201,13,2.8,0.05,6,Delivered
+INV-10314,2026-03-06,East,Wholesale,P302,134,4.5,0.08,4,Delivered
+INV-10315,2026-03-12,West,Online,P202,13,4.6,0.08,0,Delivered
+INV-10316,2026-03-25,North,Retail,P202,68,4.6,0,0,Delivered
+INV-10317,2026-03-01,North,Retail,P301,52,4.4,0,2,Delivered
+INV-10318,2026-03-16,South,Retail,P303,70,3.9,0.03,2,Delivered
+INV-10319,2026-03-15,East,Wholesale,P301,58,4.4,0.05,1,Delivered
+INV-10320,2026-03-27,North,Retail,P301,106,4.4,0.05,1,Delivered
+INV-10321,2026-03-17,West,Retail,P302,37,4.5,0.03,0,Delivered
+INV-10322,2026-03-04,South,Retail,P203,75,3.7,0.05,0,Delivered
+INV-10323,2026-03-10, NORTH ,Retail,P202,48,4.6,0,1,Delivered
+INV-10324,2026-03-17,North, retail, p202 ,81,4.6,0.08,1,Delivered
+INV-10325,2026-03-27,South,Wholesale,P203,142,3.7,0,1,Delivered
+INV-10326,2026-03-20,East,Wholesale,P301,72,4.4,0.05,0,Delivered
+INV-10327,2026-03-27,North,Wholesale,P103,96,6.2,0,2,Delivered
+INV-10328,2026-03-02,North,Online,P203,29,3.7,0,2,Delivered
+INV-10329,2026-03-22,South,Retail,P202,28,4.6,0.08,0,Delivered
+INV-10330,2026-03-14,South,Wholesale,P201,172,2.8,0,1,Delivered
+INV-10331,2026-03-05,North,Retail,P203,66,3.7,0.05,2,Delivered
+INV-10332,2026-03-28,South,Wholesale,P201,54,2.8,0,0,Delivered
+INV-10333,2026-03-01,South,Online,P103,109,6.2,0.05,0,Delivered
+INV-10334,2026-03-06,South,Retail,P101,45,5.5,0.08,0,Delivered
+INV-10335,2026-03-18,North,Online,P103,74,6.2,0,0,Delivered
+INV-10336,2026-03-01,East,Retail,P302,100,4.5,0.05,0,Delivered
+INV-10337,2026-03-11, NORTH ,Online,P101,47,5.5,0,0,Delivered
+INV-10338,2026-03-01,North,Retail,P203,83,3.7,0.03,0,Delivered
+INV-10339,2026-03-13,South,Wholesale,P202,94,4.6,0.05,1,Delivered
+INV-10340,2026-03-21,North,Wholesale,P303,60,3.9,0.03,1,Delivered
+INV-10341,2026-03-17,East, wholesale,P202,216,4.6,0.03,0,Delivered
+INV-10342,2026-03-24,West,Online,P203,48,3.7,0,1,Delivered
+INV-10343,2026-03-03,West,Online, p302 ,101,4.5,0.03,2,Delivered
+INV-10344,2026-03-17,East,Wholesale,P102,104,6.8,0.05,0,Delivered
+INV-10345,2026-03-26,South,Retail,P202,21,4.6,0.08,2,Delivered
+INV-10346,2026-03-20,East,Online,P103,27,6.2,0.08,0,Delivered
+INV-10347,2026-03-28,South,Retail,P202,39,4.6,0,0,Delivered
+INV-10348,2026-03-19,North,Retail,P302,81,4.5,0.05,6,Delivered
+INV-10349,2026-03-12,East,Online,P201,87,2.8,0.08,1,Delivered
+INV-10350,2026-03-11,North,Wholesale,P302,190,4.5,0.03,0,Delivered
+INV-10351,2026-03-16, SOUTH ,Retail,P103,36,6.2,0.08,4,Delivered
+INV-10352,2026-03-18,South,Retail,P101,28,5.5,0.05,0,Delivered
+INV-10353,2026-03-21,East,Retail,P302,36,4.5,0,6,Delivered
+INV-10354,2026-03-03,West,Wholesale,P103,116,6.2,0,0,Delivered
+INV-10355,2026-03-07,West,Online,P303,53,3.9,0,0,Delivered
+INV-10356,2026-03-04,West,Wholesale,P301,132,4.4,0.08,1,Delivered
+INV-10357,2026-03-09,North,Wholesale,P102,134,6.8,0.05,0,Delivered
+INV-10358,2026-03-15,South, wholesale,P301,104,4.4,0.03,0,Delivered
+INV-10359,2026-03-18,North,Retail,P102,52,6.8,0,0,Delivered
+INV-10360,2026-03-03,North,Retail,P301,33,4.4,0,0,Delivered
+INV-10361,2026-03-13,East,Online,P101,110,5.5,0.05,1,Delivered
+INV-10362,2026-03-21,South,Retail, p203 ,85,3.7,0.08,0,Delivered
+INV-10363,2026-03-02,North,Retail,P303,67,3.9,0.03,0,Delivered
+INV-10364,2026-03-16,West,Wholesale,P102,94,6.8,0.05,0,Delivered
+INV-10365,2026-03-17, NORTH ,Retail,P203,64,3.7,0.03,0,Delivered
+INV-10366,2026-03-12,West,Wholesale,P103,36,6.2,0,4,Delivered
+INV-10367,2026-03-18,West,Retail,P303,48,3.9,0,4,Delivered
+INV-10368,2026-03-25,South,Retail,P102,38,6.8,0.05,1,Delivered
+INV-10369,2026-03-02,South,Retail,P302,60,4.5,0.08,0,Delivered
+INV-10370,2026-03-22,West,Wholesale,P102,140,6.8,0.05,0,Cancelled
+INV-10371,2026-03-08,West,Retail,P102,103,6.8,0.05,0,Delivered
+INV-10372,2026-03-11,South,Retail,P301,76,4.4,0.05,0,Delivered
+INV-10373,2026-03-12,West,Retail,P203,86,3.7,0.05,0,Delivered
+INV-10374,2026-03-15,South,Online,P201,104,2.8,0.03,1,Delivered
+INV-10375,2026-03-01,North, retail,P301,67,4.4,0.03,0,Delivered
+INV-10376,2026-03-16,East,Online,P201,37,2.8,0.05,6,Delivered
+INV-10377,2026-03-20,North,Online,P103,23,6.2,0.05,4,Delivered
+INV-10378,2026-03-12,South,Retail,P101,82,5.5,0.08,1,Delivered
+INV-10379,2026-03-12, WEST ,Retail,P303,12,3.9,0,0,Delivered
+INV-10380,2026-03-26,North,Retail,P301,22,4.4,0.08,0,Delivered
+INV-10381,2026-03-17,East,Retail, p303 ,50,3.9,0.03,1,Delivered
+INV-10382,2026-03-11,West,Retail,P103,30,6.2,0.05,0,Delivered
+INV-10383,2026-03-02,East,Wholesale,P303,186,3.9,0.05,0,Delivered
+INV-10384,2026-03-04,East,Retail,P302,80,4.5,0.08,4,Delivered
+INV-10385,2026-03-19,North,Wholesale,P101,178,5.5,0,0,Delivered
+INV-10386,2026-03-06,South,Retail,P303,17,3.9,0.03,0,Delivered
+INV-10387,2026-03-17,East,Retail,P302,94,4.5,0.08,0,Delivered
+INV-10388,2026-03-21,East,Wholesale,P303,216,3.9,0.05,0,Delivered
+INV-10389,2026-03-08,North,Retail,P202,37,4.6,0.08,2,Delivered
+INV-10390,2026-03-01,East,Online,P303,17,3.9,0.03,0,Delivered
+INV-10391,2026-03-15,East,Wholesale,P202,80,4.6,0.08,2,Delivered
+INV-10392,2026-03-05,South, wholesale,P101,118,5.5,0.08,0,Delivered
+INV-10393,2026-03-23, SOUTH ,Retail,P103,13,6.2,0.08,0,Delivered
+INV-10394,2026-03-23,West,Wholesale,P301,72,4.4,0.03,4,Delivered
+INV-10395,2026-03-15,East,Wholesale,P201,64,2.8,0,0,Delivered
+INV-10396,2026-03-12,North,Retail,P302,77,4.5,0.08,6,Delivered
+INV-10397,2026-03-08,North,Wholesale,P303,204,3.9,0.05,0,Delivered
+INV-10398,2026-03-19,North,Wholesale,P103,100,6.2,0.05,0,Delivered
+INV-10399,2026-03-08,North,Online,P103,54,6.2,0.05,0,Delivered
+INV-10400,2026-03-18,East,Online, p303 ,86,3.9,0.05,4,Delivered
+INV-10401,2026-03-26,West,Wholesale,P202,102,4.6,0.05,0,Delivered
+INV-10402,2026-03-22,East,Retail,P203,18,3.7,0.03,2,Delivered
+INV-10403,2026-03-18,North,Wholesale,P103,158,6.2,0.03,0,Delivered
+INV-10404,2026-03-20,North,Retail,P203,66,3.7,0,0,Delivered
+INV-10405,2026-03-21,South,Wholesale,P301,146,4.4,0.05,6,Delivered
+INV-10406,2026-03-26,West,Wholesale,P301,150,4.4,0.03,0,Delivered
+INV-10407,2026-03-24, EAST ,Retail,P201,44,2.8,0.05,0,Delivered
+INV-10408,2026-03-11,North,Retail,P303,35,3.9,0,1,Delivered
+INV-10409,2026-03-08,West, retail,P301,94,4.4,0.05,0,Delivered
+INV-10410,2026-03-01,East,Wholesale,P303,206,3.9,0.03,2,Delivered
+INV-10411,2026-03-27,North,Wholesale,P202,88,4.6,0.08,0,Delivered
+INV-10412,2026-03-15,North,Retail,P302,63,4.5,0.08,0,Delivered
+INV-10413,2026-03-20,East,Retail,P303,85,3.9,0.03,1,Delivered
+INV-10414,2026-03-23,West,Wholesale,P103,146,6.2,0.05,0,Delivered
+INV-10415,2026-03-10,East,Retail,P303,86,3.9,0,0,Delivered
+INV-10416,2026-03-10,North,Wholesale,P202,140,4.6,0.03,2,Delivered
+INV-10417,2026-03-26,South,Wholesale,P201,78,2.8,0.08,1,Delivered
+INV-10418,2026-03-07,East,Retail,P101,96,5.5,0.08,0,Delivered
+INV-10419,2026-03-28,West,Retail, p303 ,109,3.9,0.08,2,Delivered
+INV-10420,2026-03-08,West,Retail,P302,87,4.5,0.05,2,Delivered
+INV-10421,2026-03-02, WEST ,Retail,P301,23,4.4,0,6,Delivered
+INV-10422,2026-03-22,South,Wholesale,P102,64,6.8,0,0,Delivered
+INV-10423,2026-03-03,East,Wholesale,P102,188,6.8,0.08,0,Delivered
+INV-10424,2026-03-19,South,Retail,P101,54,5.5,0.03,1,Delivered
+INV-10425,2026-03-10,South,Retail,P203,45,3.7,0.08,0,Delivered
+INV-10426,2026-03-17,South, online,P303,30,3.9,0.03,4,Delivered
+INV-10427,2026-03-02,South,Retail,P101,66,5.5,0.03,2,Delivered
+INV-10428,2026-03-03,North,Retail,P103,51,6.2,0.08,0,Delivered
+INV-10429,2026-03-20,West,Retail,P203,99,3.7,0.05,0,Delivered
+INV-10430,2026-03-07,North,Retail,P301,20,4.4,0.08,0,Delivered
+INV-10431,2026-03-16,East,Online,P303,70,3.9,0,0,Delivered
+INV-10432,2026-03-06,East,Retail,P102,82,6.8,0,6,Delivered
+INV-10433,2026-03-14,South,Retail,P102,40,6.8,0,0,Delivered
+INV-10434,2026-03-28,North,Retail,P303,26,3.9,0,0,Delivered
+INV-10435,2026-03-13, EAST ,Wholesale,P303,104,3.9,0.08,2,Delivered
+INV-10436,2026-03-12,North,Retail,P302,26,4.5,0.03,1,Delivered
+INV-10437,2026-03-19,East,Retail,P201,105,2.8,0.03,1,Delivered
+INV-10438,2026-03-19,North,Wholesale, p101 ,34,5.5,0.08,0,Delivered
+INV-10439,2026-03-14,South,Wholesale,P301,28,4.4,0.05,1,Delivered
+INV-10440,2026-03-23,North,Wholesale,P302,120,4.5,0.03,4,Delivered
+INV-10441,2026-03-06,North,Wholesale,P102,202,6.8,0.08,1,Delivered
+INV-10442,2026-03-20,North,Retail,P203,99,3.7,0.08,0,Delivered
+INV-10443,2026-03-24,East, wholesale,P301,206,4.4,0.05,0,Delivered
+INV-10444,2026-03-05,North,Retail,P103,54,6.2,0.05,0,Delivered
+INV-10445,2026-03-08,South,Wholesale,P101,150,5.5,0,1,Delivered
+INV-10446,2026-03-08,South,Retail,P201,76,2.8,0.03,0,Delivered
+INV-10447,2026-03-26,East,Wholesale,P103,26,6.2,0.03,2,Delivered
+INV-10448,2026-03-07,North,Wholesale,P302,96,4.5,0.03,2,Delivered
+INV-10449,2026-03-26, NORTH ,Retail,P303,107,3.9,0.03,0,Delivered
+INV-10450,2026-03-21,West,Retail,P202,56,4.6,0.05,4,Delivered
+INV-10451,2026-04-09,East,Retail,P202,94,4.6,0.03,0,Delivered
+INV-10452,2026-04-19,South,Retail,P101,109,5.5,0.03,0,Delivered
+INV-10453,2026-04-24,North,Retail,P201,22,2.8,0.05,4,Delivered
+INV-10454,2026-04-24,South,Wholesale,P101,106,5.5,0.03,0,Delivered
+INV-10455,2026-04-23,East,Online,P101,76,5.5,0,2,Delivered
+INV-10456,2026-04-08,South,Wholesale,P302,168,4.5,0,0,Delivered
+INV-10457,2026-04-18,North,Wholesale, p102 ,38,6.8,0.08,6,Delivered
+INV-10458,2026-04-07,West,Retail,P203,72,3.7,0.03,0,Delivered
+INV-10459,2026-04-06,South,Online,P302,35,4.5,0.08,4,Delivered
+INV-10460,2026-04-11,East, retail,P101,12,5.5,0.03,0,Delivered
+INV-10461,2026-04-04,South,Online,P203,82,3.7,0.08,0,Delivered
+INV-10462,2026-04-02,East,Wholesale,P102,112,6.8,0,0,Delivered
+INV-10463,2026-04-19, WEST ,Retail,P103,22,6.2,0.08,1,Delivered
+INV-10464,2026-04-09,East,Retail,P101,45,5.5,0.08,0,Delivered
+INV-10465,2026-04-04,North,Retail,P303,104,3.9,0.05,2,Delivered
+INV-10466,2026-04-12,North,Retail,P101,54,5.5,0,0,Delivered
+INV-10467,2026-04-20,North,Retail,P103,62,6.2,0,1,Delivered
+INV-10468,2026-04-25,South,Wholesale,P103,74,6.2,0.05,1,Delivered
+INV-10469,2026-04-12,South,Wholesale,P302,56,4.5,0.03,0,Delivered
+INV-10470,2026-04-12,North,Retail,P203,74,3.7,0,0,Delivered
+INV-10471,2026-04-23,East,Wholesale,P101,140,5.5,0.03,2,Delivered
+INV-10472,2026-04-09,North,Retail,P303,22,3.9,0.03,4,Delivered
+INV-10473,2026-04-09,North,Online,P101,97,5.5,0,4,Delivered
+INV-10474,2026-04-17,North,Retail,P303,68,3.9,0.03,2,Delivered
+INV-10475,2026-04-08,East,Retail,P101,110,5.5,0.05,2,Delivered
+INV-10476,2026-04-27,North,Retail, p302 ,18,4.5,0.08,1,Delivered
+INV-10477,2026-04-24, NORTH , wholesale,P302,78,4.5,0.08,0,Delivered
+INV-10478,2026-04-19,North,Wholesale,P302,154,4.5,0.03,1,Delivered
+INV-10479,2026-04-22,East,Wholesale,P102,94,6.8,0.03,1,Delivered
+INV-10480,2026-04-09,West,Retail,P301,59,4.4,0,2,Delivered
+INV-10481,2026-04-22,North,Retail,P102,22,6.8,0,1,Delivered
+INV-10482,2026-04-22,East,Wholesale,P103,26,6.2,0.05,1,Delivered
+INV-10483,2026-04-24,North,Wholesale,P203,188,3.7,0.03,2,Delivered
+INV-10484,2026-04-25,West,Retail,P202,96,4.6,0.05,0,Delivered
+INV-10485,2026-04-03,North,Retail,P203,87,3.7,0.03,0,Delivered
+INV-10486,2026-04-12,East,Retail,P302,17,4.5,0.05,0,Delivered
+INV-10487,2026-04-12,West,Online,P202,65,4.6,0.03,0,Delivered
+INV-10488,2026-04-07,South,Wholesale,P303,144,3.9,0,6,Delivered
+INV-10489,2026-04-12,North,Online,P202,91,4.6,0.05,2,Delivered
+INV-10490,2026-04-24,South,Wholesale,P102,196,6.8,0.03,4,Delivered
+INV-10491,2026-04-24, EAST ,Wholesale,P303,126,3.9,0.05,0,Delivered
+INV-10492,2026-04-16,East,Online,P301,37,4.4,0.03,2,Delivered
+INV-10493,2026-04-20,West,Wholesale,P203,88,3.7,0.08,0,Cancelled
+INV-10494,2026-04-26,South, retail,P302,60,4.5,0,0,Delivered
+INV-10495,2026-04-16,South,Online, p101 ,44,5.5,0.08,1,Delivered
+INV-10496,2026-04-09,South,Retail,P102,23,6.8,0.05,4,Delivered
+INV-10497,2026-04-23,East,Wholesale,P103,78,6.2,0.08,1,Delivered
+INV-10498,2026-04-17,West,Retail,P301,44,4.4,0.05,1,Delivered
+INV-10499,2026-04-23,South,Retail,P103,35,6.2,0.03,0,Delivered
+INV-10500,2026-04-01,North,Retail,P103,18,6.2,0.03,0,Delivered
+INV-10501,2026-04-11,East,Online,P203,39,3.7,0.05,4,Delivered
+INV-10502,2026-04-09,South,Retail,P201,81,2.8,0,1,Delivered
+INV-10503,2026-04-27,North,Retail,P201,103,2.8,0,4,Delivered
+INV-10504,2026-04-21,North,Retail,P202,93,4.6,0.05,1,Delivered
+INV-10505,2026-04-18, EAST ,Retail,P202,28,4.6,0.03,1,Delivered
+INV-10506,2026-04-25,North,Wholesale,P203,74,3.7,0.08,4,Delivered
+INV-10507,2026-04-22,South,Retail,P303,40,3.9,0.08,1,Delivered
+INV-10508,2026-04-17,South,Retail,P303,105,3.9,0.08,0,Delivered
+INV-10509,2026-04-26,West,Retail,P202,76,4.6,0,0,Delivered
+INV-10510,2026-04-02,North,Retail,P301,50,4.4,0.08,0,Delivered
+INV-10511,2026-04-08,North, retail,P201,26,2.8,0.03,1,Delivered
+INV-10512,2026-04-26,North,Retail,P103,65,6.2,0.08,0,Delivered
+INV-10513,2026-04-24,North,Retail,P303,76,3.9,0.08,0,Delivered
+INV-10514,2026-04-24,South,Online, p103 ,52,6.2,0.05,1,Delivered
+INV-10515,2026-04-24,East,Online,P103,30,6.2,0.03,2,Delivered
+INV-10516,2026-04-14,West,Wholesale,P303,140,3.9,0.05,0,Delivered
+INV-10517,2026-04-22,North,Wholesale,P102,126,6.8,0.03,0,Delivered
+INV-10518,2026-04-01,South,Online,P201,101,2.8,0.03,0,Delivered
+INV-10519,2026-04-05, EAST ,Retail,P202,41,4.6,0,4,Delivered
+INV-10520,2026-04-01,East,Retail,P303,73,3.9,0,1,Delivered
+INV-10521,2026-04-04,North,Retail,P301,91,4.4,0,2,Delivered
+INV-10522,2026-04-26,North,Retail,P201,21,2.8,0,4,Delivered
+INV-10523,2026-04-24,North,Retail,P102,13,6.8,0.05,0,Delivered
+INV-10524,2026-04-14,South,Wholesale,P103,82,6.2,0.05,0,Delivered
+INV-10525,2026-04-27,East,Wholesale,P203,122,3.7,0.08,1,Delivered
+INV-10526,2026-04-26,South,Retail,P201,60,2.8,0.05,0,Delivered
+INV-10527,2026-04-25,West,Wholesale,P202,172,4.6,0.05,1,Delivered
+INV-10528,2026-04-08,North, retail,P101,47,5.5,0,0,Delivered
+INV-10529,2026-04-04,North,Retail,P303,73,3.9,0.03,0,Delivered
+INV-10530,2026-04-21,North,Retail,P203,12,3.7,0.08,2,Delivered
+INV-10531,2026-04-11,East,Online,P103,106,6.2,0.05,2,Delivered
+INV-10532,2026-04-04,North,Retail,P101,97,5.5,0,4,Delivered
+INV-10533,2026-04-23, WEST ,Wholesale, p103 ,206,6.2,0.03,4,Delivered
+INV-10534,2026-04-15,North,Retail,P201,19,2.8,0.08,1,Delivered
+INV-10535,2026-04-14,East,Online,P303,23,3.9,0.05,0,Delivered
+INV-10536,2026-04-10,West,Online,P101,93,5.5,0,0,Delivered
+INV-10537,2026-04-15,South,Retail,P303,92,3.9,0.03,1,Delivered
+INV-10538,2026-04-28,East,Retail,P301,64,4.4,0,1,Delivered
+INV-10539,2026-04-15,North,Wholesale,P303,54,3.9,0.08,0,Delivered
+INV-10540,2026-04-02,North,Retail,P203,103,3.7,0.08,0,Delivered
+INV-10541,2026-04-21,West,Retail,P101,97,5.5,0,0,Delivered
+INV-10542,2026-04-23,East,Retail,P303,108,3.9,0.05,0,Delivered
+INV-10543,2026-04-14,South,Retail,P301,103,4.4,0.03,0,Delivered
+INV-10544,2026-04-01,East,Wholesale,P303,112,3.9,0.03,4,Delivered
+INV-10545,2026-04-20,East, online,P103,106,6.2,0.08,0,Delivered
+INV-10546,2026-04-28,North,Online,P203,19,3.7,0.03,1,Delivered
+INV-10547,2026-04-01, SOUTH ,Retail,P201,109,2.8,0.08,2,Delivered
+INV-10548,2026-04-25,East,Wholesale,P202,68,4.6,0.03,0,Delivered
+INV-10549,2026-04-12,North,Retail,P201,51,2.8,0.05,0,Delivered
+INV-10550,2026-04-11,North,Wholesale,P301,136,4.4,0,1,Delivered
+INV-10551,2026-04-20,South,Wholesale,P103,64,6.2,0.03,0,Delivered
+INV-10552,2026-04-13,West,Retail, p103 ,82,6.2,0.03,4,Delivered
+INV-10553,2026-04-16,East,Retail,P101,99,5.5,0,6,Delivered
+INV-10554,2026-04-21,East,Wholesale,P201,58,2.8,0,1,Delivered
+INV-10555,2026-04-16,North,Wholesale,P202,92,4.6,0.08,0,Delivered
+INV-10556,2026-04-11,West,Retail,P101,68,5.5,0.03,0,Delivered
+INV-10557,2026-04-05,East,Online,P201,35,2.8,0.08,2,Delivered
+INV-10558,2026-04-08,West,Wholesale,P203,134,3.7,0,0,Delivered
+INV-10559,2026-04-08,South,Online,P102,54,6.8,0.03,0,Delivered
+INV-10560,2026-04-12,East,Wholesale,P203,118,3.7,0.08,6,Delivered
+INV-10561,2026-04-09, EAST ,Retail,P203,63,3.7,0,0,Delivered
+INV-10562,2026-04-25,South, wholesale,P201,26,2.8,0,2,Delivered
+INV-10563,2026-04-01,North,Wholesale,P103,146,6.2,0.03,0,Delivered
+INV-10564,2026-04-18,South,Retail,P301,35,4.4,0,0,Delivered
+INV-10565,2026-04-19,East,Retail,P303,37,3.9,0.05,1,Delivered
+INV-10566,2026-04-21,East,Retail,P103,49,6.2,0.08,2,Delivered
+INV-10567,2026-04-18,North,Retail,P102,109,6.8,0.05,0,Delivered
+INV-10568,2026-04-02,East,Retail,P302,109,4.5,0.05,0,Delivered
+INV-10569,2026-04-23,North,Retail,P203,89,3.7,0.08,2,Delivered
+INV-10570,2026-04-26,North,Wholesale,P201,40,2.8,0.03,1,Delivered
+INV-10571,2026-04-10,East,Wholesale, p103 ,160,6.2,0.03,0,Delivered
+INV-10572,2026-04-10,East,Wholesale,P301,82,4.4,0.03,4,Delivered
+INV-10573,2026-04-10,East,Retail,P201,53,2.8,0,2,Delivered
+INV-10574,2026-04-12,North,Online,P202,22,4.6,0,0,Delivered
+INV-10575,2026-04-04, EAST ,Wholesale,P302,204,4.5,0.05,2,Delivered
+INV-10576,2026-04-20,West,Online,P203,18,3.7,0.05,1,Delivered
+INV-10577,2026-04-21,North,Wholesale,P202,24,4.6,0,0,Delivered
+INV-10578,2026-04-15,West,Retail,P201,80,2.8,0,0,Delivered
+INV-10579,2026-04-16,North, online,P103,77,6.2,0.03,2,Delivered
+INV-10580,2026-04-01,North,Online,P202,52,4.6,0.03,4,Delivered
+INV-10581,2026-04-11,South,Retail,P102,96,6.8,0.08,0,Delivered
+INV-10582,2026-04-26,East,Retail,P303,19,3.9,0.05,2,Delivered
+INV-10583,2026-04-17,West,Online,P303,102,3.9,0.05,0,Delivered
+INV-10584,2026-04-26,West,Wholesale,P302,112,4.5,0.03,1,Delivered
+INV-10585,2026-04-10,North,Retail,P303,89,3.9,0.05,1,Delivered
+INV-10586,2026-04-11,East,Retail,P102,17,6.8,0.08,0,Delivered
+INV-10587,2026-04-11,West,Wholesale,P203,186,3.7,0.08,6,Delivered
+INV-10588,2026-04-15,North,Retail,P203,29,3.7,0.03,1,Delivered
+INV-10589,2026-04-25, NORTH ,Retail,P102,93,6.8,0.03,1,Delivered
+INV-10590,2026-04-17,West,Retail, p103 ,67,6.2,0.03,1,Delivered
+INV-10591,2026-04-22,North,Retail,P303,37,3.9,0,0,Delivered
+INV-10592,2026-04-20,North,Wholesale,P201,126,2.8,0,0,Delivered
+INV-10593,2026-04-12,South,Wholesale,P103,66,6.2,0,6,Delivered
+INV-10594,2026-04-19,East,Retail,P103,35,6.2,0,0,Delivered
+INV-10595,2026-04-26,North,Online,P202,42,4.6,0.03,0,Delivered
+INV-10596,2026-04-05,West, retail,P101,68,5.5,0,0,Delivered
+INV-10597,2026-04-24,East,Wholesale,P201,132,2.8,0.08,0,Delivered
+INV-10598,2026-04-20,East,Wholesale,P201,80,2.8,0.05,4,Delivered
+INV-10599,2026-04-06,South,Retail,P301,21,4.4,0.08,0,Delivered
+INV-10600,2026-04-03,North,Wholesale,P101,58,5.5,0.03,2,Delivered
+INV-10601,2026-05-12,West,Online,P302,83,4.5,0,0,Delivered
+INV-10602,2026-05-12,North,Retail,P202,43,4.6,0,0,Delivered
+INV-10603,2026-05-25, SOUTH ,Retail,P202,33,4.6,0.08,0,Delivered
+INV-10604,2026-05-08,East,Retail,P202,30,4.6,0.08,0,Delivered
+INV-10605,2026-05-19,East,Wholesale,P302,134,4.5,0.08,0,Delivered
+INV-10606,2026-05-20,East,Retail,P203,73,3.7,0,1,Delivered
+INV-10607,2026-05-18,North,Wholesale,P103,168,6.2,0.08,0,Delivered
+INV-10608,2026-05-19,South,Wholesale,P303,76,3.9,0.03,0,Delivered
+INV-10609,2026-05-27,West,Online, p202 ,39,4.6,0.08,0,Delivered
+INV-10610,2026-05-07,East,Retail,P202,19,4.6,0,2,Delivered
+INV-10611,2026-05-23,North,Retail,P202,19,4.6,0.03,2,Delivered
+INV-10612,2026-05-01,East,Wholesale,P302,110,4.5,0.05,0,Delivered
+INV-10613,2026-05-24,West, online,P202,97,4.6,0,0,Delivered
+INV-10614,2026-05-03,East,Wholesale,P101,88,5.5,0,1,Delivered
+INV-10615,2026-05-05,North,Retail,P102,36,6.8,0.05,0,Delivered
+INV-10616,2026-05-27,South,Retail,P201,18,2.8,0.03,0,Cancelled
+INV-10617,2026-05-15, EAST ,Wholesale,P103,158,6.2,0.05,0,Delivered
+INV-10618,2026-05-07,South,Wholesale,P102,110,6.8,0.08,0,Delivered
+INV-10619,2026-05-11,West,Online,P103,96,6.2,0,1,Delivered
+INV-10620,2026-05-27,East,Wholesale,P302,104,4.5,0.03,0,Delivered
+INV-10621,2026-05-11,North,Retail,P303,65,3.9,0.08,0,Delivered
+INV-10622,2026-05-10,East,Wholesale,P301,78,4.4,0.08,2,Delivered
+INV-10623,2026-05-13,South,Retail,P301,66,4.4,0.03,4,Delivered
+INV-10624,2026-05-07,North,Wholesale,P201,116,2.8,0,0,Delivered
+INV-10625,2026-05-16,South,Wholesale,P301,116,4.4,0.05,2,Delivered
+INV-10626,2026-05-28,East,Wholesale,P302,164,4.5,0.05,0,Delivered
+INV-10627,2026-05-27,North,Retail,P202,54,4.6,0,0,Delivered
+INV-10628,2026-05-19,East,Online, p103 ,44,6.2,0.03,0,Delivered
+INV-10629,2026-05-14,North,Retail,P302,55,4.5,0.05,0,Delivered
+INV-10630,2026-05-22,East, wholesale,P103,176,6.2,0.08,2,Delivered
+INV-10631,2026-05-04, NORTH ,Wholesale,P101,132,5.5,0.08,0,Delivered
+INV-10632,2026-05-04,East,Retail,P102,81,6.8,0,0,Delivered
+INV-10633,2026-05-26,South,Retail,P101,17,5.5,0.08,0,Delivered
+INV-10634,2026-05-24,East,Retail,P203,61,3.7,0.05,1,Delivered
+INV-10635,2026-05-15,West,Wholesale,P303,24,3.9,0.08,0,Delivered
+INV-10636,2026-05-07,East,Retail,P103,83,6.2,0,0,Delivered
+INV-10637,2026-05-26,West,Retail,P203,18,3.7,0.08,6,Delivered
+INV-10638,2026-05-28,East,Wholesale,P101,98,5.5,0.08,0,Delivered
+INV-10639,2026-05-22,East,Wholesale,P302,102,4.5,0.03,0,Delivered
+INV-10640,2026-05-19,West,Wholesale,P101,180,5.5,0.03,0,Delivered
+INV-10641,2026-05-28,South,Wholesale,P202,128,4.6,0,0,Delivered
+INV-10642,2026-05-12,East,Retail,P301,104,4.4,0.05,0,Delivered
+INV-10643,2026-05-14,South,Retail,P203,26,3.7,0.03,1,Delivered
+INV-10644,2026-05-21,South,Retail,P103,33,6.2,0.03,1,Delivered
+INV-10645,2026-05-16, EAST ,Retail,P103,35,6.2,0.08,6,Delivered
+INV-10646,2026-05-22,East,Wholesale,P303,116,3.9,0.05,0,Delivered
+INV-10647,2026-05-28,West, retail, p302 ,88,4.5,0.05,4,Delivered
+INV-10648,2026-05-18,West,Online,P102,76,6.8,0.05,0,Delivered
+INV-10649,2026-05-11,South,Online,P303,12,3.9,0.03,6,Delivered
+INV-10650,2026-05-13,West,Retail,P101,39,5.5,0.08,0,Delivered
+INV-10651,2026-05-22,North,Wholesale,P102,58,6.8,0.03,2,Delivered
+INV-10652,2026-05-08,East,Retail,P301,97,4.4,0.08,4,Delivered
+INV-10653,2026-05-06,South,Wholesale,P102,196,6.8,0.03,0,Delivered
+INV-10654,2026-05-24,South,Online,P103,86,6.2,0.05,6,Delivered
+INV-10655,2026-05-03,West,Retail,P201,86,2.8,0.08,0,Delivered
+INV-10656,2026-05-20,West,Retail,P102,69,6.8,0.05,1,Delivered
+INV-10657,2026-05-11,North,Online,P302,77,4.5,0.05,2,Delivered
+INV-10658,2026-05-15,South,Retail,P201,99,2.8,0.05,0,Delivered
+INV-10659,2026-05-10, EAST ,Retail,P203,37,3.7,0.03,1,Delivered
+INV-10660,2026-05-03,North,Wholesale,P102,98,6.8,0,0,Delivered
+INV-10661,2026-05-13,East,Retail,P202,12,4.6,0.08,0,Delivered
+INV-10662,2026-05-08,North,Retail,P201,58,2.8,0,0,Delivered
+INV-10663,2026-05-14,South,Wholesale,P203,146,3.7,0.03,1,Delivered
+INV-10664,2026-05-25,West, retail,P203,54,3.7,0.03,0,Delivered
+INV-10665,2026-05-28,South,Retail,P203,51,3.7,0.05,0,Delivered
+INV-10666,2026-05-17,South,Retail, p201 ,20,2.8,0.05,0,Delivered
+INV-10667,2026-05-10,North,Retail,P102,69,6.8,0.03,1,Delivered
+INV-10668,2026-05-27,South,Retail,P202,103,4.6,0.05,0,Delivered
+INV-10669,2026-05-05,North,Retail,P103,68,6.2,0,0,Delivered
+INV-10670,2026-05-03,West,Retail,P103,28,6.2,0.05,1,Delivered
+INV-10671,2026-05-10,West,Wholesale,P202,146,4.6,0.05,0,Delivered
+INV-10672,2026-05-11,North,Wholesale,P303,146,3.9,0.05,6,Delivered
+INV-10673,2026-05-18, NORTH ,Wholesale,P203,192,3.7,0,1,Delivered
+INV-10674,2026-05-06,West,Retail,P301,83,4.4,0,2,Delivered
+INV-10675,2026-05-11,West,Retail,P202,53,4.6,0.03,0,Delivered
+INV-10676,2026-05-24,West,Wholesale,P303,110,3.9,0,6,Delivered
+INV-10677,2026-05-20,West,Retail,P303,73,3.9,0,0,Delivered
+INV-10678,2026-05-25,West,Online,P303,84,3.9,0.05,0,Delivered
+INV-10679,2026-05-26,East,Retail,P103,21,6.2,0.05,1,Delivered
+INV-10680,2026-05-09,South,Wholesale,P301,52,4.4,0,4,Delivered
+INV-10681,2026-05-15,West, retail,P101,58,5.5,0.05,0,Delivered
+INV-10682,2026-05-19,East,Retail,P303,32,3.9,0.03,6,Delivered
+INV-10683,2026-05-28,North,Retail,P203,86,3.7,0.08,0,Delivered
+INV-10684,2026-05-08,East,Retail,P103,54,6.2,0.05,1,Delivered
+INV-10685,2026-05-14,South,Retail, p103 ,109,6.2,0.03,1,Delivered
+INV-10686,2026-05-04,West,Wholesale,P201,160,2.8,0,0,Delivered
+INV-10687,2026-05-26, WEST ,Retail,P203,24,3.7,0.05,0,Delivered
+INV-10688,2026-05-18,North,Wholesale,P202,218,4.6,0.05,0,Delivered
+INV-10689,2026-05-26,North,Retail,P303,92,3.9,0,1,Delivered
+INV-10690,2026-05-26,East,Wholesale,P302,202,4.5,0,2,Delivered
+INV-10691,2026-05-20,South,Wholesale,P202,220,4.6,0,0,Delivered
+INV-10692,2026-05-24,East,Online,P302,84,4.5,0.08,0,Delivered
+INV-10693,2026-05-16,South,Retail,P201,90,2.8,0.08,1,Delivered
+INV-10694,2026-05-28,South,Retail,P102,94,6.8,0.08,0,Delivered
+INV-10695,2026-05-21,East,Wholesale,P203,116,3.7,0,2,Delivered
+INV-10696,2026-05-27,South,Retail,P201,49,2.8,0.05,0,Delivered
+INV-10697,2026-05-19,West,Retail,P302,74,4.5,0,2,Delivered
+INV-10698,2026-05-10,North, retail,P202,27,4.6,0.03,1,Delivered
+INV-10699,2026-05-27,West,Retail,P201,40,2.8,0,1,Delivered
+INV-10700,2026-05-22,North,Online,P101,83,5.5,0,2,Delivered
+INV-10701,2026-05-05, NORTH ,Retail,P201,31,2.8,0.08,2,Delivered
+INV-10702,2026-05-23,North,Retail,P103,101,6.2,0.05,1,Delivered
+INV-10703,2026-05-08,South,Wholesale,P203,84,3.7,0.03,6,Delivered
+INV-10704,2026-05-16,South,Retail, p103 ,36,6.2,0,6,Delivered
+INV-10705,2026-05-10,East,Retail,P302,83,4.5,0.05,0,Delivered
+INV-10706,2026-05-24,North,Retail,P102,80,6.8,0.03,0,Delivered
+INV-10707,2026-05-22,North,Online,P101,61,5.5,0.08,0,Delivered
+INV-10708,2026-05-19,West,Wholesale,P203,36,3.7,0.05,1,Delivered
+INV-10709,2026-05-05,North,Wholesale,P103,58,6.2,0.03,0,Delivered
+INV-10710,2026-05-06,North,Wholesale,P203,116,3.7,0.08,0,Delivered
+INV-10711,2026-05-05,East,Wholesale,P103,140,6.2,0.05,0,Delivered
+INV-10712,2026-05-02,North,Wholesale,P301,166,4.4,0,0,Delivered
+INV-10713,2026-05-04,North,Wholesale,P301,90,4.4,0.03,0,Delivered
+INV-10714,2026-05-19,North,Retail,P202,98,4.6,0.05,0,Delivered
+INV-10715,2026-05-12, EAST , retail,P303,72,3.9,0,4,Delivered
+INV-10716,2026-05-16,North,Retail,P301,13,4.4,0.05,1,Delivered
+INV-10717,2026-05-20,North,Retail,P202,52,4.6,0.03,4,Delivered
+INV-10718,2026-05-16,East,Retail,P201,105,2.8,0.03,0,Delivered
+INV-10719,2026-05-12,North,Retail,P302,79,4.5,0,0,Delivered
+INV-10720,2026-05-17,South,Retail,P203,67,3.7,0.05,0,Delivered
+INV-10721,2026-05-06,South,Wholesale,P203,200,3.7,0.03,0,Delivered
+INV-10722,2026-05-17,South,Wholesale,P102,176,6.8,0.05,2,Delivered
+INV-10723,2026-05-22,South,Retail, p101 ,35,5.5,0.03,2,Delivered
+INV-10724,2026-05-23,East,Retail,P201,87,2.8,0.08,0,Delivered
+INV-10725,2026-05-09,West,Online,P102,22,6.8,0,1,Delivered
+INV-10726,2026-05-21,North,Wholesale,P101,146,5.5,0.03,1,Delivered
+INV-10727,2026-05-09,West,Wholesale,P202,174,4.6,0.03,0,Delivered
+INV-10728,2026-05-24,East,Online,P202,46,4.6,0.03,0,Delivered
+INV-10729,2026-05-15, SOUTH ,Retail,P201,74,2.8,0,0,Delivered
+INV-10730,2026-05-07,West,Retail,P303,74,3.9,0.05,1,Delivered
+INV-10731,2026-05-13,East,Retail,P303,64,3.9,0,0,Delivered
+INV-10732,2026-05-28,South, retail,P103,110,6.2,0,1,Delivered
+INV-10733,2026-05-04,North,Retail,P103,30,6.2,0.03,0,Delivered
+INV-10734,2026-05-17,South,Retail,P203,54,3.7,0.03,0,Delivered
+INV-10735,2026-05-06,North,Retail,P302,92,4.5,0,1,Delivered
+INV-10736,2026-05-07,South,Retail,P203,85,3.7,0.05,0,Delivered
+INV-10737,2026-05-20,West,Wholesale,P303,192,3.9,0,0,Delivered
+INV-10738,2026-05-16,South,Wholesale,P302,106,4.5,0.03,0,Delivered
+INV-10739,2026-05-18,South,Wholesale,P203,214,3.7,0,2,Cancelled
+INV-10740,2026-05-15,West,Wholesale,P302,46,4.5,0.08,0,Delivered
+INV-10741,2026-05-07,West,Retail,P103,44,6.2,0.03,2,Delivered
+INV-10742,2026-05-22,East,Retail, p302 ,86,4.5,0.03,0,Delivered
+INV-10743,2026-05-14, EAST ,Wholesale,P101,120,5.5,0.05,4,Delivered
+INV-10744,2026-05-24,South,Online,P301,51,4.4,0.08,0,Delivered
+INV-10745,2026-05-16,West,Retail,P203,38,3.7,0.03,1,Delivered
+INV-10746,2026-05-07,North,Retail,P301,32,4.4,0.08,0,Delivered
+INV-10747,2026-05-12,East,Wholesale,P201,186,2.8,0.08,0,Delivered
+INV-10748,2026-05-21,South,Wholesale,P303,198,3.9,0.05,1,Delivered
+INV-10749,2026-05-04,East, retail,P302,75,4.5,0.03,1,Delivered
+INV-10750,2026-05-02,West,Online,P301,83,4.4,0.03,0,Delivered
+INV-10751,2026-06-06,South,Retail,P102,60,6.8,0.08,4,Delivered
+INV-10752,2026-06-10,East,Wholesale,P202,64,4.6,0.05,0,Delivered
+INV-10753,2026-06-04,East,Retail,P201,34,2.8,0,1,Delivered
+INV-10754,2026-06-03,South,Retail,P202,67,4.6,0.03,4,Delivered
+INV-10755,2026-06-06,South,Wholesale,P101,30,5.5,0,0,Delivered
+INV-10756,2026-06-15,North,Retail,P302,14,4.5,0.03,1,Delivered
+INV-10757,2026-06-16, EAST ,Wholesale,P102,184,6.8,0,0,Delivered
+INV-10758,2026-06-28,West,Online,P301,85,4.4,0.05,2,Delivered
+INV-10759,2026-06-03,West,Online,P202,33,4.6,0,2,Delivered
+INV-10760,2026-06-19,North,Retail,P202,58,4.6,0,0,Delivered
+INV-10761,2026-06-05,North,Retail, p303 ,38,3.9,0,1,Delivered
+INV-10762,2026-06-27,West,Retail,P303,46,3.9,0.03,1,Delivered
+INV-10763,2026-06-05,West,Online,P201,53,2.8,0,1,Delivered
+INV-10764,2026-06-03,North,Retail,P202,35,4.6,0,0,Delivered
+INV-10765,2026-06-27,North,Retail,P203,40,3.7,0.05,0,Delivered
+INV-10766,2026-06-14,East, online,P201,64,2.8,0.08,4,Delivered
+INV-10767,2026-06-04,North,Wholesale,P201,44,2.8,0,1,Delivered
+INV-10768,2026-06-16,West,Online,P301,83,4.4,0.08,0,Delivered
+INV-10769,2026-06-02,West,Retail,P303,108,3.9,0.08,0,Delivered
+INV-10770,2026-06-17,North,Retail,P301,14,4.4,0,0,Delivered
+INV-10771,2026-06-25, NORTH ,Wholesale,P301,86,4.4,0.05,0,Delivered
+INV-10772,2026-06-15,North,Retail,P203,97,3.7,0.03,0,Delivered
+INV-10773,2026-06-11,East,Retail,P102,86,6.8,0.08,4,Delivered
+INV-10774,2026-06-28,North,Retail,P103,99,6.2,0.03,2,Delivered
+INV-10775,2026-06-28,East,Retail,P303,42,3.9,0.08,4,Delivered
+INV-10776,2026-06-20,South,Wholesale,P101,64,5.5,0.03,2,Delivered
+INV-10777,2026-06-28,North,Wholesale,P301,90,4.4,0.08,0,Delivered
+INV-10778,2026-06-27,North,Retail,P303,75,3.9,0.05,0,Delivered
+INV-10779,2026-06-05,West,Online,P201,51,2.8,0.05,0,Delivered
+INV-10780,2026-06-08,West,Wholesale, p201 ,128,2.8,0.05,1,Delivered
+INV-10781,2026-06-20,East,Retail,P102,57,6.8,0.03,1,Delivered
+INV-10782,2026-06-11,South,Online,P302,97,4.5,0.05,1,Delivered
+INV-10783,2026-06-01,South, retail,P103,56,6.2,0.08,6,Delivered
+INV-10784,2026-06-25,East,Wholesale,P302,72,4.5,0.05,4,Delivered
+INV-10785,2026-06-16, SOUTH ,Wholesale,P201,130,2.8,0.05,0,Delivered
+INV-10786,2026-06-22,South,Wholesale,P303,216,3.9,0.08,6,Delivered
+INV-10787,2026-06-17,West,Retail,P301,72,4.4,0.08,1,Delivered
+INV-10788,2026-06-24,South,Retail,P202,51,4.6,0.05,1,Delivered
+INV-10789,2026-06-12,East,Wholesale,P301,56,4.4,0.05,1,Delivered
+INV-10790,2026-06-02,South,Online,P102,76,6.8,0,6,Delivered
+INV-10791,2026-06-26,East,Retail,P303,72,3.9,0,0,Delivered
+INV-10792,2026-06-19,West,Wholesale,P303,126,3.9,0.05,0,Delivered
+INV-10793,2026-06-21,West,Wholesale,P302,180,4.5,0,0,Delivered
+INV-10794,2026-06-19,South,Retail,P203,109,3.7,0.03,2,Delivered
+INV-10795,2026-06-10,South,Retail,P302,60,4.5,0,0,Delivered
+INV-10796,2026-06-06,East,Online,P103,53,6.2,0.05,0,Delivered
+INV-10797,2026-06-14,West,Online,P301,89,4.4,0,0,Delivered
+INV-10798,2026-06-22,East,Retail,P102,101,6.8,0,1,Delivered
+INV-10799,2026-06-09, SOUTH ,Retail, p102 ,22,6.8,0.03,2,Delivered
+INV-10800,2026-06-24,North, retail,P101,49,5.5,0.03,2,Delivered
+INV-10801,2026-06-14,North,Retail,P201,18,2.8,0.03,2,Delivered
+INV-10802,2026-06-22,North,Wholesale,P303,112,3.9,0,0,Delivered
+INV-10803,2026-06-16,East,Online,P103,79,6.2,0.05,0,Delivered
+INV-10804,2026-06-22,West,Wholesale,P201,82,2.8,0.08,0,Delivered
+INV-10805,2026-06-25,North,Retail,P103,103,6.2,0.08,0,Delivered
+INV-10806,2026-06-09,North,Retail,P201,28,2.8,0.03,0,Delivered
+INV-10807,2026-06-08,North,Wholesale,P303,94,3.9,0.05,0,Delivered
+INV-10808,2026-06-06,South,Wholesale,P101,100,5.5,0.08,0,Delivered
+INV-10809,2026-06-18,West,Retail,P203,61,3.7,0.05,4,Delivered
+INV-10810,2026-06-14,North,Retail,P201,72,2.8,0.08,1,Delivered
+INV-10811,2026-06-21,North,Retail,P302,18,4.5,0.08,4,Delivered
+INV-10812,2026-06-05,East,Retail,P102,21,6.8,0.03,4,Delivered
+INV-10813,2026-06-17, EAST ,Retail,P102,24,6.8,0.05,0,Delivered
+INV-10814,2026-06-23,West,Retail,P202,103,4.6,0.03,2,Delivered
+INV-10815,2026-06-09,East,Retail,P203,108,3.7,0,0,Delivered
+INV-10816,2026-06-24,East,Online,P203,77,3.7,0.08,1,Delivered
+INV-10817,2026-06-15,East, retail,P101,19,5.5,0.05,2,Delivered
+INV-10818,2026-06-02,West,Retail, p302 ,66,4.5,0,0,Delivered
+INV-10819,2026-06-05,West,Wholesale,P201,102,2.8,0.05,0,Delivered
+INV-10820,2026-06-06,South,Wholesale,P101,28,5.5,0.03,4,Delivered
+INV-10821,2026-06-12,South,Wholesale,P103,58,6.2,0,0,Delivered
+INV-10822,2026-06-17,East,Retail,P203,81,3.7,0.05,0,Delivered
+INV-10823,2026-06-10,West,Online,P202,72,4.6,0.05,0,Delivered
+INV-10824,2026-06-11,East,Retail,P301,81,4.4,0,1,Delivered
+INV-10825,2026-06-16,East,Retail,P101,49,5.5,0.03,0,Delivered
+INV-10826,2026-06-21,South,Retail,P201,63,2.8,0.03,2,Delivered
+INV-10827,2026-06-04, NORTH ,Online,P202,26,4.6,0.05,0,Delivered
+INV-10828,2026-06-02,West,Retail,P101,14,5.5,0.08,0,Delivered
+INV-10829,2026-06-19,North,Wholesale,P203,74,3.7,0,4,Delivered
+INV-10830,2026-06-13,East,Retail,P301,100,4.4,0.03,0,Delivered
+INV-10831,2026-06-06,West,Retail,P203,14,3.7,0,6,Delivered
+INV-10832,2026-06-16,East,Wholesale,P203,184,3.7,0.03,1,Delivered
+INV-10833,2026-06-09,West,Wholesale,P101,108,5.5,0,0,Delivered
+INV-10834,2026-06-07,South, wholesale,P202,154,4.6,0.08,4,Delivered
+INV-10835,2026-06-17,South,Online,P301,51,4.4,0.03,0,Delivered
+INV-10836,2026-06-08,West,Online,P203,72,3.7,0.03,1,Delivered
+INV-10837,2026-06-07,East,Wholesale, p201 ,150,2.8,0,1,Delivered
+INV-10838,2026-06-09,West,Wholesale,P202,180,4.6,0,0,Delivered
+INV-10839,2026-06-10,South,Wholesale,P201,144,2.8,0.03,4,Delivered
+INV-10840,2026-06-04,North,Online,P301,53,4.4,0.03,4,Delivered
+INV-10841,2026-06-08, SOUTH ,Wholesale,P103,150,6.2,0.05,2,Delivered
+INV-10842,2026-06-08,South,Retail,P301,91,4.4,0.08,0,Delivered
+INV-10843,2026-06-05,North,Retail,P103,17,6.2,0.03,2,Delivered
+INV-10844,2026-06-14,East,Retail,P101,98,5.5,0.03,6,Delivered
+INV-10845,2026-06-21,East,Online,P201,64,2.8,0.03,0,Delivered
+INV-10846,2026-06-14,South,Retail,P301,12,4.4,0.03,6,Delivered
+INV-10847,2026-06-25,West,Retail,P302,14,4.5,0.08,1,Delivered
+INV-10848,2026-06-01,East,Retail,P202,45,4.6,0.08,1,Delivered
+INV-10849,2026-06-05,East,Retail,P202,80,4.6,0.08,0,Delivered
+INV-10850,2026-06-26,South,Wholesale,P102,66,6.8,0.05,4,Delivered
+INV-10851,2026-06-23,South, online,P301,63,4.4,0,0,Delivered
+INV-10852,2026-06-02,East,Wholesale,P302,58,4.5,0.03,1,Delivered
+INV-10853,2026-06-18,North,Retail,P203,38,3.7,0,1,Delivered
+INV-10854,2026-06-01,West,Retail,P301,93,4.4,0.03,0,Delivered
+INV-10855,2026-06-23, SOUTH ,Retail,P301,53,4.4,0.08,0,Delivered
+INV-10856,2026-06-20,West,Online, p102 ,110,6.8,0.05,1,Delivered
+INV-10857,2026-06-11,North,Wholesale,P202,204,4.6,0.08,1,Delivered
+INV-10858,2026-06-27,East,Wholesale,P301,148,4.4,0.05,0,Delivered
+INV-10859,2026-06-02,West,Online,P301,86,4.4,0.08,0,Delivered
+INV-10860,2026-06-26,North,Wholesale,P101,162,5.5,0,2,Delivered
+INV-10861,2026-06-25,North,Online,P103,101,6.2,0.03,0,Delivered
+INV-10862,2026-06-22,North,Retail,P302,100,4.5,0.03,1,Cancelled
+INV-10863,2026-06-11,East,Wholesale,P302,194,4.5,0.05,1,Delivered
+INV-10864,2026-06-06,East,Wholesale,P301,172,4.4,0.03,4,Delivered
+INV-10865,2026-06-03,East,Retail,P301,103,4.4,0.05,0,Delivered
+INV-10866,2026-06-12,North,Retail,P203,35,3.7,0.05,4,Delivered
+INV-10867,2026-06-17,South,Online,P102,90,6.8,0.05,0,Delivered
+INV-10868,2026-06-01,South, retail,P302,55,4.5,0.03,2,Delivered
+INV-10869,2026-06-18, EAST ,Wholesale,P202,88,4.6,0.08,0,Delivered
+INV-10870,2026-06-17,North,Retail,P302,84,4.5,0.08,1,Delivered
+INV-10871,2026-06-17,North,Wholesale,P203,100,3.7,0.05,1,Delivered
+INV-10872,2026-06-23,East,Wholesale,P303,70,3.9,0.03,1,Delivered
+INV-10873,2026-06-03,North,Online,P203,56,3.7,0.08,0,Delivered
+INV-10874,2026-06-03,North,Retail,P302,81,4.5,0,0,Delivered
+INV-10875,2026-06-28,North,Retail, p201 ,13,2.8,0.08,0,Delivered
+INV-10876,2026-06-20,East,Retail,P201,77,2.8,0.05,0,Delivered
+INV-10877,2026-06-08,North,Retail,P103,62,6.2,0.03,4,Delivered
+INV-10878,2026-06-15,South,Retail,P302,103,4.5,0.08,4,Delivered
+INV-10879,2026-06-27,East,Retail,P202,74,4.6,0.03,0,Delivered
+INV-10880,2026-06-22,East,Retail,P202,19,4.6,0.05,1,Delivered
+INV-10881,2026-06-01,North,Retail,P201,81,2.8,0,1,Delivered
+INV-10882,2026-06-08,North,Retail,P301,22,4.4,0,0,Delivered
+INV-10883,2026-06-16, NORTH ,Wholesale,P203,212,3.7,0.05,0,Delivered
+INV-10884,2026-06-03,South,Retail,P301,46,4.4,0.03,0,Delivered
+INV-10885,2026-06-04,North, retail,P102,14,6.8,0.03,0,Delivered
+INV-10886,2026-06-14,East,Retail,P201,27,2.8,0.08,1,Delivered
+INV-10887,2026-06-22,North,Retail,P301,22,4.4,0.05,1,Delivered
+INV-10888,2026-06-19,West,Online,P202,91,4.6,0.05,0,Delivered
+INV-10889,2026-06-10,East,Wholesale,P203,144,3.7,0,1,Delivered
+INV-10890,2026-06-23,East,Wholesale,P303,32,3.9,0.03,0,Delivered
+INV-10891,2026-06-24,North,Wholesale,P102,52,6.8,0.05,0,Delivered
+INV-10892,2026-06-20,North,Retail,P102,95,6.8,0,2,Delivered
+INV-10893,2026-06-18,West,Online,P102,100,6.8,0,1,Delivered
+INV-10894,2026-06-15,North,Wholesale, p202 ,146,4.6,0.08,4,Delivered
+INV-10895,2026-06-22,East,Wholesale,P303,198,3.9,0,0,Delivered
+INV-10896,2026-06-11,South,Retail,P103,60,6.2,0,0,Delivered
+INV-10897,2026-06-28, SOUTH ,Retail,P301,50,4.4,0,0,Delivered
+INV-10898,2026-06-21,North,Retail,P301,83,4.4,0.05,0,Delivered
+INV-10899,2026-06-27,North,Wholesale,P302,84,4.5,0.05,1,Delivered
+INV-10900,2026-06-15,North,Retail,P101,69,5.5,0,1,Delivered
+INV-10901,2026-07-12,East,Wholesale,P301,220,4.4,0.03,1,Delivered
+INV-10902,2026-07-12,West, wholesale,P101,34,5.5,0.03,2,Delivered
+INV-10903,2026-07-27,North,Online,P103,58,6.2,0.03,1,Delivered
+INV-10904,2026-07-23,North,Wholesale,P301,90,4.4,0,0,Delivered
+INV-10905,2026-07-07,North,Retail,P103,51,6.2,0.03,0,Delivered
+INV-10906,2026-07-06,South,Wholesale,P302,90,4.5,0,2,Delivered
+INV-10907,2026-07-18,East,Retail,P102,71,6.8,0.08,0,Delivered
+INV-10908,2026-07-03,South,Online,P302,99,4.5,0.08,0,Delivered
+INV-10909,2026-07-14,West,Online,P303,32,3.9,0.08,6,Delivered
+INV-10910,2026-07-02,East,Wholesale,P301,112,4.4,0.03,0,Delivered
+INV-10911,2026-07-01, EAST ,Retail,P201,81,2.8,0.08,6,Delivered
+INV-10912,2026-07-16,North,Retail,P101,93,5.5,0.05,1,Delivered
+INV-10913,2026-07-02,North,Retail, p102 ,76,6.8,0,1,Delivered
+INV-10914,2026-07-27,South,Retail,P102,31,6.8,0.05,0,Delivered
+INV-10915,2026-07-01,East,Retail,P201,101,2.8,0.05,0,Delivered
+INV-10916,2026-07-19,North,Retail,P201,59,2.8,0,2,Delivered
+INV-10917,2026-07-06,South,Wholesale,P101,164,5.5,0.05,0,Delivered
+INV-10918,2026-07-18,North,Retail,P303,74,3.9,0,0,Delivered
+INV-10919,2026-07-10,East, retail,P102,23,6.8,0.05,0,Delivered
+INV-10920,2026-07-07,North,Online,P203,28,3.7,0.03,1,Delivered
+INV-10921,2026-07-20,East,Retail,P103,68,6.2,0.03,0,Delivered
+INV-10922,2026-07-22,East,Wholesale,P303,64,3.9,0.05,0,Delivered
+INV-10923,2026-07-03,East,Retail,P301,19,4.4,0.03,2,Delivered
+INV-10924,2026-07-24,South,Retail,P201,92,2.8,0.03,0,Delivered
+INV-10925,2026-07-26, NORTH ,Retail,P102,84,6.8,0.05,0,Delivered
+INV-10926,2026-07-19,South,Retail,P101,34,5.5,0.05,0,Delivered
+INV-10927,2026-07-02,South,Retail,P202,102,4.6,0,1,Delivered
+INV-10928,2026-07-16,North,Retail,P303,85,3.9,0.03,2,Delivered
+INV-10929,2026-07-01,South,Wholesale,P301,62,4.4,0.05,0,Delivered
+INV-10930,2026-07-06,North,Wholesale,P201,94,2.8,0.05,0,Delivered
+INV-10931,2026-07-23,South,Wholesale,P303,78,3.9,0,1,Delivered
+INV-10932,2026-07-27,East,Retail, p202 ,82,4.6,0.03,0,Delivered
+INV-10933,2026-07-09,North,Wholesale,P103,216,6.2,0,0,Delivered
+INV-10934,2026-07-19,East,Retail,P102,23,6.8,0.03,0,Delivered
+INV-10935,2026-07-02,East,Wholesale,P201,140,2.8,0.03,4,Delivered
+INV-10936,2026-07-06,South, retail,P303,95,3.9,0.03,2,Delivered
+INV-10937,2026-07-11,North,Retail,P102,64,6.8,0.08,0,Delivered
+INV-10938,2026-07-06,West,Retail,P302,15,4.5,0.08,0,Delivered
+INV-10939,2026-07-22, NORTH ,Retail,P301,45,4.4,0.05,0,Delivered
+INV-10940,2026-07-26,North,Wholesale,P202,64,4.6,0.08,2,Delivered
+INV-10941,2026-07-02,East,Wholesale,P101,108,5.5,0.03,0,Delivered
+INV-10942,2026-07-15,South,Retail,P101,105,5.5,0.08,0,Delivered
+INV-10943,2026-07-19,South,Online,P303,69,3.9,0.05,2,Delivered
+INV-10944,2026-07-15,East,Wholesale,P302,192,4.5,0.08,1,Delivered
+INV-10945,2026-07-27,South,Wholesale,P102,212,6.8,0.05,0,Delivered
+INV-10946,2026-07-22,West,Retail,P301,56,4.4,0.08,2,Delivered
+INV-10947,2026-07-06,West,Wholesale,P103,196,6.2,0,1,Delivered
+INV-10948,2026-07-03,East,Online,P103,12,6.2,0,6,Delivered
+INV-10949,2026-07-23,West,Wholesale,P302,36,4.5,0.08,0,Delivered
+INV-10950,2026-07-16,South,Retail,P103,27,6.2,0.08,6,Delivered
+INV-10951,2026-07-20,West,Retail, p103 ,57,6.2,0.08,1,Delivered
+INV-10952,2026-07-02,North,Retail,P302,65,4.5,0.05,0,Delivered
+INV-10953,2026-07-02, NORTH , online,P102,94,6.8,0,2,Delivered
+INV-10954,2026-07-11,East,Online,P103,97,6.2,0.03,1,Delivered
+INV-10955,2026-07-07,North,Online,P301,12,4.4,0.03,2,Delivered
+INV-10956,2026-07-14,East,Retail,P102,86,6.8,0,0,Delivered
+INV-10957,2026-07-02,South,Retail,P201,85,2.8,0.05,4,Delivered
+INV-10958,2026-07-03,East,Retail,P201,16,2.8,0,0,Delivered
+INV-10959,2026-07-06,East,Retail,P303,37,3.9,0.08,1,Delivered
+INV-10960,2026-07-12,North,Retail,P102,37,6.8,0.08,0,Delivered
+INV-10961,2026-07-08,West,Wholesale,P303,200,3.9,0,4,Delivered
+INV-10962,2026-07-02,West,Retail,P103,44,6.2,0.03,4,Delivered
+INV-10963,2026-07-11,West,Retail,P103,42,6.2,0.08,0,Delivered
+INV-10964,2026-07-05,South,Online,P303,13,3.9,0,0,Delivered
+INV-10965,2026-07-21,South,Wholesale,P202,72,4.6,0.08,2,Delivered
+INV-10966,2026-07-08,West,Retail,P202,30,4.6,0.05,1,Delivered
+INV-10967,2026-07-25, EAST ,Wholesale,P302,28,4.5,0,1,Delivered
+INV-10968,2026-07-14,North,Wholesale,P303,64,3.9,0.03,0,Delivered
+INV-10969,2026-07-05,South,Retail,P302,90,4.5,0.03,0,Delivered
+INV-10970,2026-07-06,South, retail, p103 ,101,6.2,0,0,Delivered
+INV-10971,2026-07-08,North,Retail,P303,39,3.9,0.03,0,Delivered
+INV-10972,2026-07-18,North,Retail,P302,26,4.5,0.08,2,Delivered
+INV-10973,2026-07-05,East,Retail,P302,71,4.5,0.05,4,Delivered
+INV-10974,2026-07-24,East,Retail,P201,51,2.8,0,0,Delivered
+INV-10975,2026-07-21,North,Wholesale,P103,204,6.2,0.05,0,Delivered
+INV-10976,2026-07-16,South,Retail,P202,40,4.6,0.03,1,Delivered
+INV-10977,2026-07-20,West,Online,P203,90,3.7,0.08,0,Delivered
+INV-10978,2026-07-18,East,Retail,P102,77,6.8,0.05,6,Delivered
+INV-10979,2026-07-23,North,Retail,P102,102,6.8,0.05,2,Delivered
+INV-10980,2026-07-17,South,Wholesale,P302,54,4.5,0.03,0,Delivered
+INV-10981,2026-07-06, WEST ,Retail,P101,23,5.5,0.08,0,Delivered
+INV-10982,2026-07-14,West,Wholesale,P302,60,4.5,0,2,Delivered
+INV-10983,2026-07-22,South,Retail,P103,26,6.2,0.03,2,Delivered
+INV-10984,2026-07-20,West,Retail,P102,41,6.8,0,0,Delivered
+INV-10985,2026-07-26,North,Online,P203,12,3.7,0.03,0,Cancelled
+INV-10986,2026-07-08,West,Retail,P203,32,3.7,0,1,Delivered
+INV-10987,2026-07-27,East, retail,P302,75,4.5,0.08,6,Delivered
+INV-10988,2026-07-27,East,Retail,P303,109,3.9,0.03,2,Delivered
+INV-10989,2026-07-22,West,Retail, p203 ,102,3.7,0.05,4,Delivered
+INV-10990,2026-07-19,North,Retail,P201,20,2.8,0.05,2,Delivered
+INV-10991,2026-07-24,East,Online,P201,94,2.8,0.08,6,Delivered
+INV-10992,2026-07-19,South,Retail,P101,66,5.5,0,1,Delivered
+INV-10993,2026-07-27,East,Retail,P303,19,3.9,0.08,0,Delivered
+INV-10994,2026-07-14,South,Wholesale,P302,174,4.5,0.08,0,Delivered
+INV-10995,2026-07-17, SOUTH ,Wholesale,P202,106,4.6,0.05,1,Delivered
+INV-10996,2026-07-01,North,Retail,P302,58,4.5,0.03,1,Delivered
+INV-10997,2026-07-17,North,Wholesale,P201,162,2.8,0.03,0,Delivered
+INV-10998,2026-07-11,North,Wholesale,P202,98,4.6,0.08,0,Delivered
+INV-10999,2026-07-23,South,Wholesale,P201,184,2.8,0,2,Delivered
+INV-11000,2026-07-04,East,Wholesale,P302,56,4.5,0,1,Delivered
+INV-11001,2026-07-24,North,Retail,P102,67,6.8,0.08,2,Delivered
+INV-11002,2026-07-27,North,Retail,P301,65,4.4,0,0,Delivered
+INV-11003,2026-07-02,East,Online,P303,24,3.9,0.05,0,Delivered
+INV-11004,2026-07-04,South, wholesale,P303,40,3.9,0.08,0,Delivered
+INV-11005,2026-07-07,North,Retail,P101,41,5.5,0.03,0,Delivered
+INV-11006,2026-07-06,North,Retail,P301,82,4.4,0.05,2,Delivered
+INV-11007,2026-07-26,West,Retail,P301,24,4.4,0.03,1,Delivered
+INV-11008,2026-07-15,East,Wholesale, p302 ,136,4.5,0,4,Delivered
+INV-11009,2026-07-11, WEST ,Retail,P203,96,3.7,0.05,4,Delivered
+INV-11010,2026-07-24,North,Retail,P101,41,5.5,0.03,1,Delivered
+INV-11011,2026-07-10,East,Retail,P301,54,4.4,0.08,0,Delivered
+INV-11012,2026-07-06,North,Retail,P303,71,3.9,0.05,0,Delivered
+INV-11013,2026-07-04,North,Retail,P301,29,4.4,0.08,1,Delivered
+INV-11014,2026-07-16,West,Wholesale,P201,152,2.8,0.05,0,Delivered
+INV-11015,2026-07-10,North,Wholesale,P301,54,4.4,0.03,0,Delivered
+INV-11016,2026-07-18,East,Online,P101,56,5.5,0.03,0,Delivered
+INV-11017,2026-07-01,East,Retail,P101,85,5.5,0.08,0,Delivered
+INV-11018,2026-07-07,East,Retail,P201,34,2.8,0,6,Delivered
+INV-11019,2026-07-24,North,Retail,P303,44,3.9,0.08,0,Delivered
+INV-11020,2026-07-13,East,Wholesale,P202,70,4.6,0,4,Delivered
+INV-11021,2026-07-13,West, wholesale,P201,92,2.8,0.05,1,Delivered
+INV-11022,2026-07-24,North,Online,P101,102,5.5,0.08,0,Delivered
+INV-11023,2026-07-25, SOUTH ,Wholesale,P102,146,6.8,0.05,0,Delivered
+INV-11024,2026-07-24,East,Retail,P302,96,4.5,0.05,2,Delivered
+INV-11025,2026-07-09,West,Online,P202,80,4.6,0.03,0,Delivered
+INV-11026,2026-07-10,South,Retail,P202,81,4.6,0.03,0,Delivered
+INV-11027,2026-07-23,North,Wholesale, p302 ,130,4.5,0.08,1,Delivered
+INV-11028,2026-07-05,West,Retail,P302,29,4.5,0.05,0,Delivered
+INV-11029,2026-07-20,West,Retail,P302,74,4.5,0,1,Delivered
+INV-11030,2026-07-02,West,Online,P201,87,2.8,0.08,0,Delivered
+INV-11031,2026-07-23,West,Retail,P203,76,3.7,0.03,4,Delivered
+INV-11032,2026-07-26,North,Retail,P303,16,3.9,0.08,0,Delivered
+INV-11033,2026-07-23,South,Online,P203,81,3.7,0.03,4,Delivered
+INV-11034,2026-07-18,West,Online,P103,55,6.2,0.03,0,Delivered
+INV-11035,2026-07-15,South,Online,P202,13,4.6,0.08,0,Delivered
+INV-11036,2026-07-16,West,Retail,P302,52,4.5,0.05,2,Delivered
+INV-11037,2026-07-09, NORTH ,Retail,P203,74,3.7,0.03,0,Delivered
+INV-11038,2026-07-14,North, retail,P203,108,3.7,0.05,1,Delivered
+INV-11039,2026-07-28,North,Retail,P301,59,4.4,0.08,0,Delivered
+INV-11040,2026-07-14,South,Wholesale,P203,84,3.7,0,0,Delivered
+INV-11041,2026-07-01,South,Wholesale,P302,108,4.5,0.05,4,Delivered
+INV-11042,2026-07-19,East,Retail,P101,33,5.5,0.03,0,Delivered
+INV-11043,2026-07-11,West,Retail,P203,106,3.7,0,0,Delivered
+INV-11044,2026-07-27,North,Retail,P201,55,2.8,0,0,Delivered
+INV-11045,2026-07-25,North,Retail,P201,13,2.8,0,1,Delivered
+INV-11046,2026-07-09,South,Wholesale, p202 ,172,4.6,0.05,2,Delivered
+INV-11047,2026-07-16,North,Wholesale,P301,192,4.4,0.03,2,Delivered
+INV-11048,2026-07-14,South,Retail,P301,15,4.4,0.08,0,Delivered
+INV-11049,2026-07-13,East,Online,P102,68,6.8,0,1,Delivered
+INV-11050,2026-07-07,South,Retail,P203,79,3.7,0.08,2,Delivered
+INV-11051,2026-08-05, EAST ,Online,P103,102,6.2,0,0,Delivered
+INV-11052,2026-08-27,East,Online,P202,98,4.6,0.03,2,Delivered
+INV-11053,2026-08-06,South,Retail,P102,109,6.8,0.03,2,Delivered
+INV-11054,2026-08-20,North,Wholesale,P201,140,2.8,0.05,1,Delivered
+INV-11055,2026-08-04,South, retail,P201,49,2.8,0.03,2,Delivered
+INV-11056,2026-08-20,East,Retail,P302,106,4.5,0.03,0,Delivered
+INV-11057,2026-08-25,West,Retail,P102,101,6.8,0,0,Delivered
+INV-11058,2026-08-16,South,Retail,P303,109,3.9,0.03,0,Delivered
+INV-11059,2026-08-20,East,Wholesale,P302,76,4.5,0,0,Delivered
+INV-11060,2026-08-25,East,Retail,P301,25,4.4,0.05,1,Delivered
+INV-11061,2026-08-25,West,Online,P101,31,5.5,0.03,6,Delivered
+INV-11062,2026-08-13,West,Retail,P101,94,5.5,0,1,Delivered
+INV-11063,2026-08-07,North,Retail,P202,55,4.6,0,1,Delivered
+INV-11064,2026-08-05,West,Retail,P101,13,5.5,0.05,0,Delivered
+INV-11065,2026-08-16, SOUTH ,Retail, p203 ,33,3.7,0.05,0,Delivered
+INV-11066,2026-08-25,East,Retail,P201,70,2.8,0.05,0,Delivered
+INV-11067,2026-08-06,East,Retail,P203,105,3.7,0.08,0,Delivered
+INV-11068,2026-08-20,South,Retail,P302,78,4.5,0.08,0,Delivered
+INV-11069,2026-08-08,North,Wholesale,P103,104,6.2,0.05,6,Delivered
+INV-11070,2026-08-22,East,Retail,P301,42,4.4,0.05,2,Delivered
+INV-11071,2026-08-01,West,Wholesale,P302,106,4.5,0.03,0,Delivered
+INV-11072,2026-08-21,South, retail,P302,15,4.5,0.05,4,Delivered
+INV-11073,2026-08-08,East,Wholesale,P103,58,6.2,0.05,0,Delivered
+INV-11074,2026-08-18,South,Retail,P102,83,6.8,0.03,1,Delivered
+INV-11075,2026-08-23,North,Wholesale,P202,54,4.6,0.03,1,Delivered
+INV-11076,2026-08-20,West,Wholesale,P303,142,3.9,0.03,0,Delivered
+INV-11077,2026-08-24,North,Retail,P302,85,4.5,0.05,1,Delivered
+INV-11078,2026-08-22,East,Wholesale,P101,188,5.5,0.03,0,Delivered
+INV-11079,2026-08-27, EAST ,Retail,P202,94,4.6,0,0,Delivered
+INV-11080,2026-08-07,South,Retail,P202,39,4.6,0.08,4,Delivered
+INV-11081,2026-08-23,North,Retail,P201,57,2.8,0,0,Delivered
+INV-11082,2026-08-21,East,Retail,P303,72,3.9,0.05,2,Delivered
+INV-11083,2026-08-11,South,Online,P203,72,3.7,0,0,Delivered
+INV-11084,2026-08-25,South,Retail, p302 ,45,4.5,0.03,1,Delivered
+INV-11085,2026-08-23,South,Wholesale,P303,104,3.9,0.08,0,Delivered
+INV-11086,2026-08-03,South,Retail,P101,29,5.5,0.05,0,Delivered
+INV-11087,2026-08-27,East,Retail,P202,71,4.6,0,0,Delivered
+INV-11088,2026-08-15,North,Wholesale,P301,48,4.4,0,0,Delivered
+INV-11089,2026-08-19,West, retail,P102,65,6.8,0,1,Delivered
+INV-11090,2026-08-05,South,Retail,P203,41,3.7,0,2,Delivered
+INV-11091,2026-08-08,South,Retail,P203,24,3.7,0.08,0,Delivered
+INV-11092,2026-08-10,West,Online,P102,61,6.8,0.05,1,Delivered
+INV-11093,2026-08-01, SOUTH ,Retail,P301,63,4.4,0.08,0,Delivered
+INV-11094,2026-08-02,South,Wholesale,P201,122,2.8,0.03,0,Delivered
+INV-11095,2026-08-21,South,Retail,P303,105,3.9,0.03,0,Delivered
+INV-11096,2026-08-15,West,Retail,P203,70,3.7,0.08,0,Delivered
+INV-11097,2026-08-09,East,Wholesale,P302,210,4.5,0.05,0,Delivered
+INV-11098,2026-08-18,West,Retail,P303,98,3.9,0.08,2,Delivered
+INV-11099,2026-08-01,South,Retail,P202,76,4.6,0,0,Delivered
+INV-11100,2026-08-21,South,Retail,P101,64,5.5,0.08,0,Delivered
+INV-11101,2026-08-18,West,Retail,P201,21,2.8,0.08,0,Delivered
+INV-11102,2026-08-25,East,Wholesale,P101,120,5.5,0,1,Delivered
+INV-11103,2026-08-28,South,Online, p101 ,23,5.5,0,0,Delivered
+INV-11104,2026-08-25,East,Wholesale,P303,78,3.9,0,1,Delivered
+INV-11105,2026-08-03,East,Retail,P301,69,4.4,0.03,4,Delivered
+INV-11106,2026-08-12,East, online,P103,52,6.2,0.03,0,Delivered
+INV-11107,2026-08-13, SOUTH ,Retail,P303,107,3.9,0.05,1,Delivered
+INV-11108,2026-08-13,South,Wholesale,P203,32,3.7,0.05,0,Cancelled
+INV-11109,2026-08-28,North,Retail,P201,94,2.8,0.08,0,Delivered
+INV-11110,2026-08-11,West,Wholesale,P103,68,6.2,0.08,1,Delivered
+INV-11111,2026-08-12,West,Online,P301,100,4.4,0.03,0,Delivered
+INV-11112,2026-08-21,East,Retail,P202,71,4.6,0.03,2,Delivered
+INV-11113,2026-08-16,South,Online,P302,33,4.5,0,1,Delivered
+INV-11114,2026-08-21,East,Retail,P203,31,3.7,0.08,1,Delivered
+INV-11115,2026-08-08,North,Retail,P303,74,3.9,0,1,Delivered
+INV-11116,2026-08-15,North,Retail,P301,21,4.4,0,0,Delivered
+INV-11117,2026-08-02,North,Retail,P103,97,6.2,0,1,Delivered
+INV-11118,2026-08-05,South,Wholesale,P203,108,3.7,0,2,Delivered
+INV-11119,2026-08-11,North,Wholesale,P301,24,4.4,0,1,Delivered
+INV-11120,2026-08-04,South,Retail,P203,99,3.7,0.05,0,Delivered
+INV-11121,2026-08-23, NORTH ,Retail,P203,31,3.7,0.08,0,Delivered
+INV-11122,2026-08-26,East,Retail, p202 ,20,4.6,0.03,0,Delivered
+INV-11123,2026-08-23,North, wholesale,P101,50,5.5,0,1,Delivered
+INV-11124,2026-08-07,South,Retail,P103,32,6.2,0,1,Delivered
+INV-11125,2026-08-28,East,Online,P201,101,2.8,0.03,0,Delivered
+INV-11126,2026-08-27,North,Online,P102,71,6.8,0.08,0,Delivered
+INV-11127,2026-08-17,East,Online,P201,91,2.8,0.05,1,Delivered
+INV-11128,2026-08-10,West,Online,P101,75,5.5,0.03,6,Delivered
+INV-11129,2026-08-16,North,Retail,P201,70,2.8,0.05,0,Delivered
+INV-11130,2026-08-20,South,Retail,P101,14,5.5,0.08,0,Delivered
+INV-11131,2026-08-20,North,Wholesale,P201,68,2.8,0,0,Delivered
+INV-11132,2026-08-12,East,Retail,P103,57,6.2,0.08,1,Delivered
+INV-11133,2026-08-11,North,Retail,P202,58,4.6,0.08,0,Delivered
+INV-11134,2026-08-11,South,Retail,P101,43,5.5,0,1,Delivered
+INV-11135,2026-08-21, NORTH ,Wholesale,P102,154,6.8,0.03,0,Delivered
+INV-11136,2026-08-05,West,Retail,P201,103,2.8,0.08,1,Delivered
+INV-11137,2026-08-22,North,Wholesale,P303,150,3.9,0.03,1,Delivered
+INV-11138,2026-08-08,East,Retail,P303,79,3.9,0.03,0,Delivered
+INV-11139,2026-08-07,South,Retail,P202,71,4.6,0.05,0,Delivered
+INV-11140,2026-08-05,North, retail,P203,44,3.7,0.03,4,Delivered
+INV-11141,2026-08-14,East,Retail, p101 ,92,5.5,0.08,0,Delivered
+INV-11142,2026-08-12,North,Online,P102,74,6.8,0,1,Delivered
+INV-11143,2026-08-03,North,Wholesale,P103,26,6.2,0.03,0,Delivered
+INV-11144,2026-08-19,North,Wholesale,P201,196,2.8,0.05,4,Delivered
+INV-11145,2026-08-06,North,Retail,P202,30,4.6,0.05,4,Delivered
+INV-11146,2026-08-02,East,Wholesale,P102,94,6.8,0.03,0,Delivered
+INV-11147,2026-08-11,North,Retail,P301,109,4.4,0.03,2,Delivered
+INV-11148,2026-08-10,North,Wholesale,P303,100,3.9,0.05,0,Delivered
+INV-11149,2026-08-12, SOUTH ,Retail,P302,65,4.5,0.03,2,Delivered
+INV-11150,2026-08-06,North,Wholesale,P302,90,4.5,0.08,0,Delivered
+INV-11151,2026-08-01,South,Retail,P303,90,3.9,0,4,Delivered
+INV-11152,2026-08-13,North,Wholesale,P203,172,3.7,0,1,Delivered
+INV-11153,2026-08-14,South,Wholesale,P201,50,2.8,0.03,4,Delivered
+INV-11154,2026-08-27,South,Retail,P201,51,2.8,0.08,0,Delivered
+INV-11155,2026-08-18,West,Online,P101,36,5.5,0.05,0,Delivered
+INV-11156,2026-08-26,North,Retail,P301,72,4.4,0,1,Delivered
+INV-11157,2026-08-08,South, wholesale,P201,142,2.8,0.03,1,Delivered
+INV-11158,2026-08-09,West,Wholesale,P102,90,6.8,0,0,Delivered
+INV-11159,2026-08-17,North,Wholesale,P101,206,5.5,0.05,0,Delivered
+INV-11160,2026-08-08,North,Retail, p203 ,45,3.7,0.03,2,Delivered
+INV-11161,2026-08-26,East,Wholesale,P202,56,4.6,0.05,2,Delivered
+INV-11162,2026-08-06,West,Retail,P203,100,3.7,0.03,4,Delivered
+INV-11163,2026-08-24, EAST ,Wholesale,P102,200,6.8,0.03,0,Delivered
+INV-11164,2026-08-16,North,Retail,P201,66,2.8,0.05,0,Delivered
+INV-11165,2026-08-08,South,Retail,P301,100,4.4,0,0,Delivered
+INV-11166,2026-08-22,South,Retail,P303,65,3.9,0.03,0,Delivered
+INV-11167,2026-08-12,North,Retail,P302,97,4.5,0.03,0,Delivered
+INV-11168,2026-08-24,North,Wholesale,P202,86,4.6,0.05,6,Delivered
+INV-11169,2026-08-21,South,Wholesale,P102,214,6.8,0.03,1,Delivered
+INV-11170,2026-08-23,North,Retail,P101,58,5.5,0.03,0,Delivered
+INV-11171,2026-08-09,West,Wholesale,P102,212,6.8,0,0,Delivered
+INV-11172,2026-08-06,East,Wholesale,P302,188,4.5,0.03,0,Delivered
+INV-11173,2026-08-18,South,Wholesale,P101,60,5.5,0.08,0,Delivered
+INV-11174,2026-08-04,East, online,P102,69,6.8,0.05,0,Delivered
+INV-11175,2026-08-24,South,Retail,P101,51,5.5,0,2,Delivered
+INV-11176,2026-08-23,West,Online,P103,94,6.2,0.08,2,Delivered
+INV-11177,2026-08-18, WEST ,Wholesale,P202,164,4.6,0,0,Delivered
+INV-11178,2026-08-07,East,Retail,P102,46,6.8,0,1,Delivered
+INV-11179,2026-08-01,West,Retail, p302 ,40,4.5,0.05,0,Delivered
+INV-11180,2026-08-14,North,Retail,P202,86,4.6,0,1,Delivered
+INV-11181,2026-08-06,East,Retail,P301,110,4.4,0,0,Delivered
+INV-11182,2026-08-15,South,Retail,P101,104,5.5,0,0,Delivered
+INV-11183,2026-08-18,South,Retail,P203,85,3.7,0.03,2,Delivered
+INV-11184,2026-08-04,South,Online,P201,14,2.8,0.08,1,Delivered
+INV-11185,2026-08-26,West,Wholesale,P203,72,3.7,0.05,0,Delivered
+INV-11186,2026-08-26,North,Online,P102,75,6.8,0.08,0,Delivered
+INV-11187,2026-08-27,North,Online,P102,44,6.8,0.03,0,Delivered
+INV-11188,2026-08-25,East,Wholesale,P303,30,3.9,0.03,2,Delivered
+INV-11189,2026-08-21,North,Retail,P301,45,4.4,0.03,1,Delivered
+INV-11190,2026-08-08,West,Wholesale,P102,46,6.8,0.05,1,Delivered
+INV-11191,2026-08-06, SOUTH , retail,P203,44,3.7,0,0,Delivered
+INV-11192,2026-08-12,South,Retail,P301,30,4.4,0.05,2,Delivered
+INV-11193,2026-08-28,North,Retail,P201,78,2.8,0,0,Delivered
+INV-11194,2026-08-04,South,Retail,P103,54,6.2,0,0,Delivered
+INV-11195,2026-08-16,North,Wholesale,P303,214,3.9,0.05,0,Delivered
+INV-11196,2026-08-22,North,Retail,P101,47,5.5,0.03,0,Delivered
+INV-11197,2026-08-04,East,Retail,P202,32,4.6,0.05,1,Delivered
+INV-11198,2026-08-25,North,Wholesale, p103 ,56,6.2,0.03,0,Delivered
+INV-11199,2026-08-17,North,Online,P302,37,4.5,0,0,Delivered
+INV-11200,2026-08-08,North,Online,P102,24,6.8,0,6,Delivered
+INV-11201,2026-09-14,East,Online,P301,25,4.4,0,1,Delivered
+INV-11202,2026-09-14,North,Retail,P102,89,6.8,0.08,0,Delivered
+INV-11203,2026-09-19,East,Online,P103,83,6.2,0,2,Delivered
+INV-11204,2026-09-03,South,Wholesale,P202,218,4.6,0,4,Delivered
+INV-11205,2026-09-15, NORTH ,Online,P201,28,2.8,0.05,0,Delivered
+INV-11206,2026-09-20,East,Retail,P101,51,5.5,0,2,Delivered
+INV-11207,2026-09-08,East,Retail,P203,65,3.7,0.05,0,Delivered
+INV-11208,2026-09-08,West, wholesale,P302,188,4.5,0,0,Delivered
+INV-11209,2026-09-02,West,Retail,P302,93,4.5,0,0,Delivered
+INV-11210,2026-09-22,South,Retail,P101,91,5.5,0.03,1,Delivered
+INV-11211,2026-09-20,North,Wholesale,P303,84,3.9,0.03,6,Delivered
+INV-11212,2026-09-13,West,Retail,P101,95,5.5,0.08,0,Delivered
+INV-11213,2026-09-12,South,Wholesale,P303,50,3.9,0,0,Delivered
+INV-11214,2026-09-09,North,Retail,P202,104,4.6,0.08,1,Delivered
+INV-11215,2026-09-18,South,Retail,P303,44,3.9,0.05,1,Delivered
+INV-11216,2026-09-02,North,Retail,P302,44,4.5,0.05,0,Delivered
+INV-11217,2026-09-27,West,Wholesale, p202 ,26,4.6,0.03,2,Delivered
+INV-11218,2026-09-08,East,Retail,P203,48,3.7,0.08,2,Delivered
+INV-11219,2026-09-13, WEST ,Retail,P202,47,4.6,0.03,4,Delivered
+INV-11220,2026-09-22,North,Retail,P202,41,4.6,0,0,Delivered
+INV-11221,2026-09-16,North,Retail,P103,31,6.2,0.03,0,Delivered
+INV-11222,2026-09-27,North,Retail,P202,69,4.6,0.05,1,Delivered
+INV-11223,2026-09-03,North,Retail,P302,70,4.5,0.05,0,Delivered
+INV-11224,2026-09-04,West,Retail,P201,38,2.8,0.05,2,Delivered
+INV-11225,2026-09-14,South, retail,P203,88,3.7,0,0,Delivered
+INV-11226,2026-09-03,West,Wholesale,P201,114,2.8,0.08,0,Delivered
+INV-11227,2026-09-07,North,Retail,P302,30,4.5,0,0,Delivered
+INV-11228,2026-09-16,North,Retail,P201,55,2.8,0.03,0,Delivered
+INV-11229,2026-09-21,North,Wholesale,P101,164,5.5,0.08,4,Delivered
+INV-11230,2026-09-01,East,Wholesale,P102,80,6.8,0.08,0,Delivered
+INV-11231,2026-09-12,East,Retail,P301,40,4.4,0.03,0,Cancelled
+INV-11232,2026-09-01,South,Retail,P201,52,2.8,0,1,Delivered
+INV-11233,2026-09-07, EAST ,Retail,P302,39,4.5,0.03,1,Delivered
+INV-11234,2026-09-16,North,Retail,P302,70,4.5,0,2,Delivered
+INV-11235,2026-09-19,East,Wholesale,P201,124,2.8,0.08,0,Delivered
+INV-11236,2026-09-19,South,Retail, p103 ,100,6.2,0.05,0,Delivered
+INV-11237,2026-09-18,West,Retail,P201,45,2.8,0,0,Delivered
+INV-11238,2026-09-06,West,Online,P203,13,3.7,0.05,0,Delivered
+INV-11239,2026-09-22,North,Online,P101,21,5.5,0.03,4,Delivered
+INV-11240,2026-09-02,West,Retail,P202,72,4.6,0.03,6,Delivered
+INV-11241,2026-09-23,West,Wholesale,P201,140,2.8,0.05,0,Delivered
+INV-11242,2026-09-28,East, retail,P301,72,4.4,0.08,2,Delivered
+INV-11243,2026-09-28,North,Retail,P101,88,5.5,0,0,Delivered
+INV-11244,2026-09-02,East,Wholesale,P303,212,3.9,0,4,Delivered
+INV-11245,2026-09-26,East,Wholesale,P202,40,4.6,0,0,Delivered
+INV-11246,2026-09-20,East,Online,P101,102,5.5,0.03,0,Delivered
+INV-11247,2026-09-04, NORTH ,Retail,P201,32,2.8,0,1,Delivered
+INV-11248,2026-09-16,East,Online,P301,34,4.4,0.08,2,Delivered
+INV-11249,2026-09-21,East,Wholesale,P301,94,4.4,0.05,4,Delivered
+INV-11250,2026-09-25,East,Wholesale,P301,170,4.4,0.08,4,Delivered
+INV-11251,2026-09-13,North,Wholesale,P303,60,3.9,0.05,2,Delivered
+INV-11252,2026-09-23,South,Retail,P302,100,4.5,0.05,0,Delivered
+INV-11253,2026-09-28,East,Online,P201,64,2.8,0.05,0,Delivered
+INV-11254,2026-09-12,South,Retail,P101,68,5.5,0.03,0,Delivered
+INV-11255,2026-09-01,West,Retail, p201 ,56,2.8,0,2,Delivered
+INV-11256,2026-09-14,East,Retail,P101,56,5.5,0,4,Delivered
+INV-11257,2026-09-01,South,Retail,P203,102,3.7,0.05,0,Delivered
+INV-11258,2026-09-20,North,Online,P302,20,4.5,0.08,1,Delivered
+INV-11259,2026-09-02,South, retail,P102,51,6.8,0.03,6,Delivered
+INV-11260,2026-09-03,East,Retail,P302,82,4.5,0.05,0,Delivered
+INV-11261,2026-09-11, SOUTH ,Retail,P302,24,4.5,0,2,Delivered
+INV-11262,2026-09-13,West,Online,P103,37,6.2,0.05,0,Delivered
+INV-11263,2026-09-17,West,Retail,P102,108,6.8,0,2,Delivered
+INV-11264,2026-09-25,South,Online,P102,15,6.8,0.03,1,Delivered
+INV-11265,2026-09-13,South,Retail,P202,36,4.6,0.08,2,Delivered
+INV-11266,2026-09-03,West,Wholesale,P203,176,3.7,0.03,0,Delivered
+INV-11267,2026-09-19,West,Wholesale,P301,100,4.4,0,0,Delivered
+INV-11268,2026-09-19,South,Retail,P203,63,3.7,0.08,0,Delivered
+INV-11269,2026-09-03,South,Retail,P303,55,3.9,0.08,1,Delivered
+INV-11270,2026-09-18,North,Wholesale,P101,150,5.5,0.08,0,Delivered
+INV-11271,2026-09-01,South,Retail,P302,50,4.5,0.05,0,Delivered
+INV-11272,2026-09-02,East,Retail,P103,54,6.2,0.05,0,Delivered
+INV-11273,2026-09-25,West,Retail,P301,30,4.4,0,2,Delivered
+INV-11274,2026-09-20,South,Retail, p203 ,63,3.7,0.05,0,Delivered
+INV-11275,2026-09-26, WEST ,Retail,P102,63,6.8,0,0,Delivered
+INV-11276,2026-09-22,North, retail,P303,31,3.9,0.03,2,Delivered
+INV-11277,2026-09-20,North,Retail,P203,45,3.7,0.08,1,Delivered
+INV-11278,2026-09-08,North,Retail,P302,33,4.5,0,0,Delivered
+INV-11279,2026-09-18,West,Online,P303,65,3.9,0,2,Delivered
+INV-11280,2026-09-27,South,Retail,P103,91,6.2,0,1,Delivered
+INV-11281,2026-09-03,East,Wholesale,P302,68,4.5,0.08,4,Delivered
+INV-11282,2026-09-16,South,Retail,P102,105,6.8,0.05,0,Delivered
+INV-11283,2026-09-18,South,Wholesale,P302,146,4.5,0,1,Delivered
+INV-11284,2026-09-03,North,Retail,P201,67,2.8,0.03,1,Delivered
+INV-11285,2026-09-02,South,Wholesale,P301,216,4.4,0,1,Delivered
+INV-11286,2026-09-23,East,Online,P303,56,3.9,0.03,1,Delivered
+INV-11287,2026-09-04,West,Retail,P103,57,6.2,0.05,4,Delivered
+INV-11288,2026-09-17,East,Retail,P102,37,6.8,0.05,0,Delivered
+INV-11289,2026-09-07, NORTH ,Wholesale,P301,94,4.4,0.05,0,Delivered
+INV-11290,2026-09-28,East,Retail,P302,102,4.5,0.08,0,Delivered
+INV-11291,2026-09-17,South,Retail,P301,41,4.4,0,0,Delivered
+INV-11292,2026-09-11,North,Online,P102,97,6.8,0,0,Delivered
+INV-11293,2026-09-03,North, retail, p202 ,105,4.6,0.05,1,Delivered
+INV-11294,2026-09-03,East,Retail,P203,101,3.7,0.05,0,Delivered
+INV-11295,2026-09-02,West,Retail,P102,27,6.8,0.05,2,Delivered
+INV-11296,2026-09-28,South,Wholesale,P201,86,2.8,0.05,2,Delivered
+INV-11297,2026-09-04,South,Online,P101,59,5.5,0.08,2,Delivered
+INV-11298,2026-09-07,North,Retail,P103,99,6.2,0,0,Delivered
+INV-11299,2026-09-14,South,Online,P201,35,2.8,0.08,2,Delivered
+INV-11300,2026-09-05,East,Wholesale,P102,32,6.8,0.03,0,Delivered
+INV-11301,2026-09-20,North,Online,P303,74,3.9,0.05,0,Delivered
+INV-11302,2026-09-17,East,Retail,P201,43,2.8,0.03,0,Delivered
+INV-11303,2026-09-28, EAST ,Retail,P101,35,5.5,0,1,Delivered
+INV-11304,2026-09-04,North,Online,P301,59,4.4,0,0,Delivered
+INV-11305,2026-09-19,North,Retail,P203,47,3.7,0.08,2,Delivered
+INV-11306,2026-09-19,East,Retail,P101,62,5.5,0.03,0,Delivered
+INV-11307,2026-09-11,East,Wholesale,P301,88,4.4,0.03,1,Delivered
+INV-11308,2026-09-09,West,Wholesale,P302,134,4.5,0.08,2,Delivered
+INV-11309,2026-09-20,South,Retail,P201,101,2.8,0.05,0,Delivered
+INV-11310,2026-09-28,West, online,P201,46,2.8,0.03,0,Delivered
+INV-11311,2026-09-08,West,Online,P201,109,2.8,0.08,4,Delivered
+INV-11312,2026-09-22,East,Retail, p301 ,46,4.4,0.08,0,Delivered
+INV-11313,2026-09-20,South,Wholesale,P102,142,6.8,0.08,0,Delivered
+INV-11314,2026-09-09,North,Retail,P103,95,6.2,0.05,2,Delivered
+INV-11315,2026-09-09,South,Retail,P102,82,6.8,0.05,0,Delivered
+INV-11316,2026-09-25,West,Retail,P202,81,4.6,0.08,0,Delivered
+INV-11317,2026-09-08, WEST ,Retail,P202,26,4.6,0.05,0,Delivered
+INV-11318,2026-09-10,West,Wholesale,P303,148,3.9,0,0,Delivered
+INV-11319,2026-09-20,West,Retail,P302,91,4.5,0,1,Delivered
+INV-11320,2026-09-21,East,Retail,P303,92,3.9,0,4,Delivered
+INV-11321,2026-09-19,North,Retail,P302,17,4.5,0.05,2,Delivered
+INV-11322,2026-09-09,East,Retail,P103,108,6.2,0.05,6,Delivered
+INV-11323,2026-09-08,South,Retail,P102,54,6.8,0.08,0,Delivered
+INV-11324,2026-09-15,South,Retail,P201,98,2.8,0,2,Delivered
+INV-11325,2026-09-08,East,Retail,P101,71,5.5,0.03,0,Delivered
+INV-11326,2026-09-15,South,Retail,P201,83,2.8,0.03,0,Delivered
+INV-11327,2026-09-23,South, wholesale,P303,32,3.9,0.03,4,Delivered
+INV-11328,2026-09-21,South,Wholesale,P302,164,4.5,0,0,Delivered
+INV-11329,2026-09-22,East,Retail,P102,107,6.8,0.03,0,Delivered
+INV-11330,2026-09-10,East,Online,P301,14,4.4,0.03,0,Delivered
+INV-11331,2026-09-06, WEST ,Retail, p103 ,108,6.2,0.08,0,Delivered
+INV-11332,2026-09-28,West,Retail,P301,49,4.4,0.05,0,Delivered
+INV-11333,2026-09-14,North,Retail,P103,104,6.2,0.03,4,Delivered
+INV-11334,2026-09-26,North,Retail,P202,71,4.6,0,0,Delivered
+INV-11335,2026-09-21,West,Wholesale,P201,170,2.8,0.08,2,Delivered
+INV-11336,2026-09-24,North,Online,P303,105,3.9,0.05,2,Delivered
+INV-11337,2026-09-09,North,Retail,P102,16,6.8,0,2,Delivered
+INV-11338,2026-09-28,North,Retail,P102,58,6.8,0.05,2,Delivered
+INV-11339,2026-09-24,West,Wholesale,P302,134,4.5,0,1,Delivered
+INV-11340,2026-09-23,West,Wholesale,P103,50,6.2,0,4,Delivered
+INV-11341,2026-09-28,South,Online,P202,85,4.6,0.03,0,Delivered
+INV-11342,2026-09-15,North,Retail,P202,26,4.6,0.08,6,Delivered
+INV-11343,2026-09-07,North,Wholesale,P101,136,5.5,0.05,0,Delivered
+INV-11344,2026-09-22,East, retail,P202,16,4.6,0.08,0,Delivered
+INV-11345,2026-09-10, EAST ,Retail,P102,99,6.8,0.05,1,Delivered
+INV-11346,2026-09-27,East,Wholesale,P201,42,2.8,0,1,Delivered
+INV-11347,2026-09-21,North,Retail,P302,23,4.5,0,1,Delivered
+INV-11348,2026-09-05,East,Retail,P302,22,4.5,0.03,1,Delivered
+INV-11349,2026-09-10,North,Wholesale,P103,46,6.2,0.08,0,Delivered
+INV-11350,2026-09-06,West,Online, p103 ,53,6.2,0.03,0,Delivered
+INV-11351,2026-10-25,North,Wholesale,P301,56,4.4,0,2,Delivered
+INV-11352,2026-10-19,East,Retail,P303,42,3.9,0,2,Delivered
+INV-11353,2026-10-23,South,Retail,P202,37,4.6,0.08,1,Delivered
+INV-11354,2026-10-18,North,Wholesale,P301,106,4.4,0.05,0,Cancelled
+INV-11355,2026-10-14,East,Retail,P302,73,4.5,0,1,Delivered
+INV-11356,2026-10-26,North,Online,P202,84,4.6,0.05,1,Delivered
+INV-11357,2026-10-25,West,Wholesale,P301,72,4.4,0.08,0,Delivered
+INV-11358,2026-10-28,South,Retail,P203,28,3.7,0.03,4,Delivered
+INV-11359,2026-10-03, EAST ,Wholesale,P302,104,4.5,0.05,1,Delivered
+INV-11360,2026-10-03,South,Online,P303,29,3.9,0.03,0,Delivered
+INV-11361,2026-10-11,North, retail,P203,41,3.7,0.08,0,Delivered
+INV-11362,2026-10-04,West,Retail,P103,24,6.2,0,1,Delivered
+INV-11363,2026-10-10,South,Retail,P202,47,4.6,0.05,0,Delivered
+INV-11364,2026-10-13,West,Online,P301,19,4.4,0.03,0,Delivered
+INV-11365,2026-10-09,East,Online,P201,49,2.8,0.05,0,Delivered
+INV-11366,2026-10-27,North,Online,P101,19,5.5,0.08,0,Delivered
+INV-11367,2026-10-04,West,Online,P301,45,4.4,0.05,0,Delivered
+INV-11368,2026-10-17,South,Retail,P102,27,6.8,0.08,1,Delivered
+INV-11369,2026-10-10,North,Retail, p101 ,72,5.5,0.05,1,Delivered
+INV-11370,2026-10-13,East,Retail,P203,55,3.7,0.05,6,Delivered
+INV-11371,2026-10-02,West,Online,P301,87,4.4,0,0,Delivered
+INV-11372,2026-10-18,North,Wholesale,P103,94,6.2,0.08,2,Delivered
+INV-11373,2026-10-08, WEST ,Wholesale,P202,210,4.6,0.03,0,Delivered
+INV-11374,2026-10-25,West,Retail,P101,79,5.5,0,2,Delivered
+INV-11375,2026-10-27,West,Retail,P303,43,3.9,0.03,0,Delivered
+INV-11376,2026-10-03,North,Retail,P202,70,4.6,0.08,2,Delivered
+INV-11377,2026-10-02,North,Wholesale,P101,162,5.5,0.03,1,Delivered
+INV-11378,2026-10-02,North, wholesale,P101,172,5.5,0.08,0,Delivered
+INV-11379,2026-10-16,East,Wholesale,P201,86,2.8,0,4,Delivered
+INV-11380,2026-10-05,West,Retail,P201,38,2.8,0,0,Delivered
+INV-11381,2026-10-13,South,Retail,P301,20,4.4,0,0,Delivered
+INV-11382,2026-10-08,North,Retail,P303,47,3.9,0.03,2,Delivered
+INV-11383,2026-10-18,South,Wholesale,P302,96,4.5,0.08,0,Delivered
+INV-11384,2026-10-20,South,Online,P201,14,2.8,0.08,0,Delivered
+INV-11385,2026-10-19,South,Online,P202,27,4.6,0.05,2,Delivered
+INV-11386,2026-10-19,North,Retail,P102,42,6.8,0.05,0,Delivered
+INV-11387,2026-10-12, NORTH ,Retail,P101,25,5.5,0.03,1,Delivered
+INV-11388,2026-10-21,North,Retail, p201 ,24,2.8,0,1,Delivered
+INV-11389,2026-10-05,South,Retail,P301,102,4.4,0.08,0,Delivered
+INV-11390,2026-10-26,North,Online,P302,46,4.5,0.08,2,Delivered
+INV-11391,2026-10-17,East,Wholesale,P202,86,4.6,0.08,0,Delivered
+INV-11392,2026-10-16,East,Online,P101,45,5.5,0.08,0,Delivered
+INV-11393,2026-10-15,South,Retail,P303,20,3.9,0.03,0,Delivered
+INV-11394,2026-10-10,South,Retail,P303,38,3.9,0.08,1,Delivered
+INV-11395,2026-10-14,West, retail,P203,51,3.7,0.08,2,Delivered
+INV-11396,2026-10-11,East,Retail,P301,108,4.4,0.03,0,Delivered
+INV-11397,2026-10-01,North,Retail,P302,19,4.5,0,0,Delivered
+INV-11398,2026-10-07,East,Retail,P102,107,6.8,0.05,0,Delivered
+INV-11399,2026-10-23,East,Wholesale,P102,54,6.8,0.05,4,Delivered
+INV-11400,2026-10-27,South,Retail,P302,94,4.5,0.03,0,Delivered
+INV-11401,2026-10-17, NORTH ,Online,P201,40,2.8,0,0,Delivered
+INV-11402,2026-10-07,North,Wholesale,P202,182,4.6,0.05,2,Delivered
+INV-11403,2026-10-26,East,Wholesale,P303,212,3.9,0.03,1,Delivered
+INV-11404,2026-10-23,East,Retail,P103,107,6.2,0.05,6,Delivered
+INV-11405,2026-10-07,East,Wholesale,P202,164,4.6,0.08,0,Delivered
+INV-11406,2026-10-17,East,Retail,P103,105,6.2,0,0,Delivered
+INV-11407,2026-10-16,West,Wholesale, p102 ,152,6.8,0.08,0,Delivered
+INV-11408,2026-10-16,South,Retail,P203,38,3.7,0,1,Delivered
+INV-11409,2026-10-26,East,Retail,P302,87,4.5,0.08,0,Delivered
+INV-11410,2026-10-20,North,Wholesale,P301,26,4.4,0.03,0,Delivered
+INV-11411,2026-10-15,North,Wholesale,P103,114,6.2,0.05,0,Delivered
+INV-11412,2026-10-19,South, wholesale,P103,88,6.2,0.08,0,Delivered
+INV-11413,2026-10-01,West,Retail,P302,110,4.5,0.08,1,Delivered
+INV-11414,2026-10-11,South,Retail,P201,92,2.8,0.05,1,Delivered
+INV-11415,2026-10-06, NORTH ,Retail,P102,77,6.8,0,4,Delivered
+INV-11416,2026-10-05,East,Wholesale,P201,136,2.8,0.08,0,Delivered
+INV-11417,2026-10-19,South,Retail,P102,30,6.8,0,0,Delivered
+INV-11418,2026-10-23,North,Retail,P102,99,6.8,0.08,0,Delivered
+INV-11419,2026-10-27,South,Online,P302,99,4.5,0.08,6,Delivered
+INV-11420,2026-10-11,South,Online,P201,23,2.8,0.03,1,Delivered
+INV-11421,2026-10-03,North,Retail,P103,99,6.2,0.05,1,Delivered
+INV-11422,2026-10-01,South,Online,P203,79,3.7,0.05,0,Delivered
+INV-11423,2026-10-08,South,Wholesale,P202,84,4.6,0,0,Delivered
+INV-11424,2026-10-07,North,Retail,P201,62,2.8,0,6,Delivered
+INV-11425,2026-10-03,South,Retail,P102,102,6.8,0.05,0,Delivered
+INV-11426,2026-10-14,East,Retail, p202 ,104,4.6,0.05,0,Delivered
+INV-11427,2026-10-08,South,Wholesale,P203,104,3.7,0,4,Delivered
+INV-11428,2026-10-20,South,Retail,P203,29,3.7,0,1,Delivered
+INV-11429,2026-10-28, WEST , retail,P202,67,4.6,0.08,0,Delivered
+INV-11430,2026-10-21,South,Wholesale,P101,148,5.5,0,0,Delivered
+INV-11431,2026-10-11,East,Retail,P303,109,3.9,0.03,0,Delivered
+INV-11432,2026-10-22,East,Wholesale,P302,32,4.5,0.03,4,Delivered
+INV-11433,2026-10-26,East,Wholesale,P203,24,3.7,0,1,Delivered
+INV-11434,2026-10-13,South,Retail,P203,32,3.7,0.03,0,Delivered
+INV-11435,2026-10-25,South,Retail,P301,108,4.4,0.08,1,Delivered
+INV-11436,2026-10-07,North,Retail,P101,73,5.5,0.05,0,Delivered
+INV-11437,2026-10-27,North,Wholesale,P301,150,4.4,0.08,0,Delivered
+INV-11438,2026-10-04,East,Retail,P303,93,3.9,0.08,0,Delivered
+INV-11439,2026-10-13,West,Retail,P301,30,4.4,0.05,6,Delivered
+INV-11440,2026-10-20,West,Retail,P202,87,4.6,0.05,0,Delivered
+INV-11441,2026-10-28,South,Retail,P201,54,2.8,0.03,0,Delivered
+INV-11442,2026-10-17,North,Retail,P301,103,4.4,0,0,Delivered
+INV-11443,2026-10-09, EAST ,Online,P101,41,5.5,0,1,Delivered
+INV-11444,2026-10-21,West,Retail,P302,98,4.5,0,4,Delivered
+INV-11445,2026-10-16,South,Wholesale, p102 ,210,6.8,0.03,0,Delivered
+INV-11446,2026-10-27,North, online,P103,72,6.2,0.03,0,Delivered
+INV-11447,2026-10-23,West,Online,P201,53,2.8,0.05,4,Delivered
+INV-11448,2026-10-01,North,Retail,P203,104,3.7,0.08,1,Delivered
+INV-11449,2026-10-24,North,Wholesale,P203,144,3.7,0,0,Delivered
+INV-11450,2026-10-03,South,Retail,P203,53,3.7,0.08,0,Delivered
+INV-11451,2026-10-27,North,Retail,P302,59,4.5,0.05,0,Delivered
+INV-11452,2026-10-09,West,Online,P301,93,4.4,0,2,Delivered
+INV-11453,2026-10-19,South,Wholesale,P301,80,4.4,0,1,Delivered
+INV-11454,2026-10-23,North,Retail,P102,74,6.8,0.03,2,Delivered
+INV-11455,2026-10-10,South,Retail,P202,75,4.6,0.03,2,Delivered
+INV-11456,2026-10-24,South,Wholesale,P202,84,4.6,0.08,0,Delivered
+INV-11457,2026-10-06, NORTH ,Retail,P203,68,3.7,0,0,Delivered
+INV-11458,2026-10-23,South,Wholesale,P101,30,5.5,0.03,0,Delivered
+INV-11459,2026-10-05,East,Retail,P203,12,3.7,0.03,2,Delivered
+INV-11460,2026-10-28,East,Retail,P203,106,3.7,0,0,Delivered
+INV-11461,2026-10-26,South,Retail,P103,75,6.2,0.05,4,Delivered
+INV-11462,2026-10-22,South,Retail,P203,36,3.7,0.08,2,Delivered
+INV-11463,2026-10-02,West, wholesale,P201,68,2.8,0.03,1,Delivered
+INV-11464,2026-10-17,North,Retail, p101 ,93,5.5,0.03,1,Delivered
+INV-11465,2026-10-23,East,Online,P302,20,4.5,0.08,2,Delivered
+INV-11466,2026-10-12,North,Online,P103,36,6.2,0.08,0,Delivered
+INV-11467,2026-10-21,East,Wholesale,P302,42,4.5,0.08,4,Delivered
+INV-11468,2026-10-10,East,Retail,P301,65,4.4,0.05,2,Delivered
+INV-11469,2026-10-11,East,Retail,P303,86,3.9,0.08,2,Delivered
+INV-11470,2026-10-14,West,Online,P303,84,3.9,0.03,0,Delivered
+INV-11471,2026-10-05, EAST ,Online,P302,80,4.5,0.03,1,Delivered
+INV-11472,2026-10-28,North,Retail,P102,48,6.8,0.08,0,Delivered
+INV-11473,2026-10-23,South,Retail,P203,37,3.7,0.08,6,Delivered
+INV-11474,2026-10-07,South,Retail,P303,44,3.9,0,1,Delivered
+INV-11475,2026-10-15,South,Retail,P203,12,3.7,0.08,0,Delivered
+INV-11476,2026-10-26,South,Retail,P302,18,4.5,0.08,0,Delivered
+INV-11477,2026-10-08,South,Wholesale,P203,134,3.7,0.03,0,Cancelled
+INV-11478,2026-10-27,South,Retail,P202,66,4.6,0.08,1,Delivered
+INV-11479,2026-10-15,West,Online,P102,25,6.8,0.03,0,Delivered
+INV-11480,2026-10-16,North, wholesale,P202,188,4.6,0.05,0,Delivered
+INV-11481,2026-10-14,West,Retail,P103,27,6.2,0.05,1,Delivered
+INV-11482,2026-10-15,South,Retail,P102,103,6.8,0.05,0,Delivered
+INV-11483,2026-10-12,North,Wholesale, p203 ,32,3.7,0.05,4,Delivered
+INV-11484,2026-10-20,South,Retail,P303,38,3.9,0.08,0,Delivered
+INV-11485,2026-10-21, WEST ,Retail,P301,24,4.4,0.05,0,Delivered
+INV-11486,2026-10-08,East,Wholesale,P302,218,4.5,0.08,0,Delivered
+INV-11487,2026-10-18,North,Retail,P101,39,5.5,0,6,Delivered
+INV-11488,2026-10-13,West,Retail,P202,95,4.6,0.03,6,Delivered
+INV-11489,2026-10-12,West,Retail,P103,61,6.2,0.05,6,Delivered
+INV-11490,2026-10-09,West,Retail,P302,19,4.5,0.03,0,Delivered
+INV-11491,2026-10-10,North,Online,P201,62,2.8,0.08,2,Delivered
+INV-11492,2026-10-09,North,Retail,P301,38,4.4,0,2,Delivered
+INV-11493,2026-10-25,North,Wholesale,P202,134,4.6,0.03,0,Delivered
+INV-11494,2026-10-16,East,Wholesale,P301,196,4.4,0,6,Delivered
+INV-11495,2026-10-11,East,Retail,P301,41,4.4,0.03,0,Delivered
+INV-11496,2026-10-09,South,Retail,P102,29,6.8,0,0,Delivered
+INV-11497,2026-10-28,East, retail,P303,49,3.9,0.05,0,Delivered
+INV-11498,2026-10-16,South,Retail,P101,62,5.5,0,0,Delivered
+INV-11499,2026-10-21, SOUTH ,Online,P203,103,3.7,0,2,Delivered
+INV-11500,2026-10-20,West,Retail,P203,30,3.7,0.03,2,Delivered
+INV-11501,2026-11-18,North,Retail,P201,105,2.8,0,0,Delivered
+INV-11502,2026-11-09,East,Online, p202 ,90,4.6,0.03,0,Delivered
+INV-11503,2026-11-17,North,Wholesale,P201,188,2.8,0.08,4,Delivered
+INV-11504,2026-11-09,South,Wholesale,P301,130,4.4,0.03,1,Delivered
+INV-11505,2026-11-21,South,Wholesale,P102,214,6.8,0.08,0,Delivered
+INV-11506,2026-11-25,North,Retail,P201,40,2.8,0.03,0,Delivered
+INV-11507,2026-11-19,North,Wholesale,P101,156,5.5,0.03,0,Delivered
+INV-11508,2026-11-12,North,Retail,P103,27,6.2,0,6,Delivered
+INV-11509,2026-11-16,North,Wholesale,P301,40,4.4,0.08,0,Delivered
+INV-11510,2026-11-05,South,Wholesale,P301,30,4.4,0.05,4,Delivered
+INV-11511,2026-11-06,East,Retail,P302,50,4.5,0.05,0,Delivered
+INV-11512,2026-11-26,West,Retail,P203,39,3.7,0.03,6,Delivered
+INV-11513,2026-11-08, WEST ,Online,P203,102,3.7,0,4,Delivered
+INV-11514,2026-11-07,East, online,P103,85,6.2,0.08,1,Delivered
+INV-11515,2026-11-22,East,Retail,P102,95,6.8,0.05,1,Delivered
+INV-11516,2026-11-01,West,Online,P203,40,3.7,0.03,0,Delivered
+INV-11517,2026-11-17,South,Wholesale,P201,174,2.8,0,1,Delivered
+INV-11518,2026-11-28,South,Retail,P101,93,5.5,0.05,0,Delivered
+INV-11519,2026-11-16,North,Wholesale,P302,182,4.5,0.08,2,Delivered
+INV-11520,2026-11-14,North,Wholesale,P101,160,5.5,0.05,0,Delivered
+INV-11521,2026-11-10,East,Retail, p101 ,29,5.5,0.08,0,Delivered
+INV-11522,2026-11-04,East,Retail,P301,48,4.4,0.03,6,Delivered
+INV-11523,2026-11-24,North,Wholesale,P302,48,4.5,0.03,1,Delivered
+INV-11524,2026-11-08,South,Online,P102,35,6.8,0.08,1,Delivered
+INV-11525,2026-11-24,North,Retail,P203,69,3.7,0.03,0,Delivered
+INV-11526,2026-11-06,South,Retail,P301,79,4.4,0.03,0,Delivered
+INV-11527,2026-11-27, EAST ,Retail,P201,70,2.8,0,2,Delivered
+INV-11528,2026-11-25,East,Retail,P202,24,4.6,0.05,0,Delivered
+INV-11529,2026-11-09,East,Retail,P103,79,6.2,0,0,Delivered
+INV-11530,2026-11-02,West,Wholesale,P301,116,4.4,0.08,4,Delivered
+INV-11531,2026-11-21,North, retail,P203,25,3.7,0.05,0,Delivered
+INV-11532,2026-11-21,North,Wholesale,P202,218,4.6,0.05,0,Delivered
+INV-11533,2026-11-12,South,Retail,P103,71,6.2,0.05,0,Delivered
+INV-11534,2026-11-22,East,Retail,P103,31,6.2,0,1,Delivered
+INV-11535,2026-11-05,South,Wholesale,P201,164,2.8,0,6,Delivered
+INV-11536,2026-11-07,North,Online,P101,100,5.5,0.03,0,Delivered
+INV-11537,2026-11-19,North,Wholesale,P101,174,5.5,0.03,0,Delivered
+INV-11538,2026-11-20,South,Wholesale,P203,188,3.7,0.05,4,Delivered
+INV-11539,2026-11-08,North,Wholesale,P103,202,6.2,0,0,Delivered
+INV-11540,2026-11-10,North,Retail, p102 ,35,6.8,0,1,Delivered
+INV-11541,2026-11-17, NORTH ,Retail,P303,68,3.9,0.05,6,Delivered
+INV-11542,2026-11-07,South,Retail,P302,108,4.5,0.05,4,Delivered
+INV-11543,2026-11-27,East,Online,P202,44,4.6,0.05,0,Delivered
+INV-11544,2026-11-07,South,Retail,P203,102,3.7,0,2,Delivered
+INV-11545,2026-11-12,South,Retail,P103,55,6.2,0.03,4,Delivered
+INV-11546,2026-11-23,West,Retail,P303,51,3.9,0,0,Delivered
+INV-11547,2026-11-21,North,Retail,P102,50,6.8,0.03,0,Delivered
+INV-11548,2026-11-16,North, retail,P102,26,6.8,0,2,Delivered
+INV-11549,2026-11-27,East,Retail,P101,75,5.5,0,0,Delivered
+INV-11550,2026-11-04,North,Retail,P201,60,2.8,0.03,1,Delivered
+INV-11551,2026-11-24,East,Retail,P102,77,6.8,0.05,2,Delivered
+INV-11552,2026-11-26,South,Retail,P202,53,4.6,0.03,0,Delivered
+INV-11553,2026-11-10,East,Retail,P103,104,6.2,0,2,Delivered
+INV-11554,2026-11-24,South,Wholesale,P202,190,4.6,0.05,1,Delivered
+INV-11555,2026-11-14, SOUTH ,Wholesale,P201,198,2.8,0.08,0,Delivered
+INV-11556,2026-11-06,East,Retail,P303,65,3.9,0.05,1,Delivered
+INV-11557,2026-11-20,North,Online,P202,80,4.6,0.05,0,Delivered
+INV-11558,2026-11-02,South,Online,P202,66,4.6,0.08,0,Delivered
+INV-11559,2026-11-23,South,Retail, p101 ,64,5.5,0,4,Delivered
+INV-11560,2026-11-18,West,Retail,P201,44,2.8,0.05,0,Delivered
+INV-11561,2026-11-10,West,Wholesale,P202,184,4.6,0.05,0,Delivered
+INV-11562,2026-11-28,North,Wholesale,P203,164,3.7,0.03,0,Delivered
+INV-11563,2026-11-09,West,Wholesale,P201,52,2.8,0,0,Delivered
+INV-11564,2026-11-13,West,Retail,P103,99,6.2,0,4,Delivered
+INV-11565,2026-11-13,North, online,P202,83,4.6,0.08,6,Delivered
+INV-11566,2026-11-09,West,Retail,P103,25,6.2,0.05,6,Delivered
+INV-11567,2026-11-04,South,Retail,P302,69,4.5,0.08,0,Delivered
+INV-11568,2026-11-02,South,Retail,P302,110,4.5,0,0,Delivered
+INV-11569,2026-11-14, EAST ,Wholesale,P302,102,4.5,0,6,Delivered
+INV-11570,2026-11-21,East,Online,P102,86,6.8,0.03,1,Delivered
+INV-11571,2026-11-03,South,Online,P302,110,4.5,0,0,Delivered
+INV-11572,2026-11-04,North,Retail,P102,39,6.8,0.03,1,Delivered
+INV-11573,2026-11-06,North,Wholesale,P103,42,6.2,0,0,Delivered
+INV-11574,2026-11-17,East,Online,P103,85,6.2,0,2,Delivered
+INV-11575,2026-11-25,South,Retail,P302,63,4.5,0.05,0,Delivered
+INV-11576,2026-11-10,South,Retail,P202,92,4.6,0.03,2,Delivered
+INV-11577,2026-11-19,North,Online,P301,107,4.4,0.05,0,Delivered
+INV-11578,2026-11-12,North,Online, p203 ,26,3.7,0.05,1,Delivered
+INV-11579,2026-11-14,North,Wholesale,P303,194,3.9,0,0,Delivered
+INV-11580,2026-11-12,East,Online,P102,44,6.8,0,0,Delivered
+INV-11581,2026-11-07,East,Retail,P103,97,6.2,0.05,1,Delivered
+INV-11582,2026-11-04,East, retail,P302,94,4.5,0.08,0,Delivered
+INV-11583,2026-11-24, NORTH ,Retail,P101,16,5.5,0.08,0,Delivered
+INV-11584,2026-11-09,South,Retail,P201,74,2.8,0.05,1,Delivered
+INV-11585,2026-11-01,East,Online,P303,104,3.9,0.08,4,Delivered
+INV-11586,2026-11-26,North,Wholesale,P203,60,3.7,0.03,4,Delivered
+INV-11587,2026-11-23,North,Online,P303,56,3.9,0.03,4,Delivered
+INV-11588,2026-11-27,East,Online,P303,52,3.9,0.08,0,Delivered
+INV-11589,2026-11-12,East,Online,P201,87,2.8,0.03,0,Delivered
+INV-11590,2026-11-09,East,Retail,P103,31,6.2,0,0,Delivered
+INV-11591,2026-11-05,South,Wholesale,P101,38,5.5,0.05,1,Delivered
+INV-11592,2026-11-27,West,Retail,P201,34,2.8,0.08,1,Delivered
+INV-11593,2026-11-14,East,Wholesale,P203,180,3.7,0.03,4,Delivered
+INV-11594,2026-11-17,West,Wholesale,P201,202,2.8,0.08,0,Delivered
+INV-11595,2026-11-28,South,Wholesale,P301,214,4.4,0.08,0,Delivered
+INV-11596,2026-11-22,West,Retail,P101,38,5.5,0.08,2,Delivered
+INV-11597,2026-11-10, SOUTH ,Retail, p301 ,25,4.4,0,0,Delivered
+INV-11598,2026-11-02,North,Retail,P202,26,4.6,0.05,2,Delivered
+INV-11599,2026-11-22,East, wholesale,P102,174,6.8,0,0,Delivered
+INV-11600,2026-11-04,South,Wholesale,P201,166,2.8,0,0,Cancelled
+INV-11601,2026-11-25,North,Retail,P303,100,3.9,0.05,0,Delivered
+INV-11602,2026-11-02,South,Wholesale,P103,168,6.2,0.03,1,Delivered
+INV-11603,2026-11-20,East,Retail,P203,108,3.7,0.08,0,Delivered
+INV-11604,2026-11-17,West,Retail,P101,15,5.5,0.05,4,Delivered
+INV-11605,2026-11-03,East,Retail,P101,24,5.5,0.03,1,Delivered
+INV-11606,2026-11-22,East,Wholesale,P202,170,4.6,0.08,2,Delivered
+INV-11607,2026-11-12,East,Retail,P101,84,5.5,0,2,Delivered
+INV-11608,2026-11-21,East,Wholesale,P102,70,6.8,0.03,1,Delivered
+INV-11609,2026-11-25,South,Retail,P301,67,4.4,0.03,0,Delivered
+INV-11610,2026-11-17,North,Retail,P102,44,6.8,0.08,0,Delivered
+INV-11611,2026-11-16, NORTH ,Wholesale,P301,70,4.4,0,2,Delivered
+INV-11612,2026-11-08,West,Wholesale,P101,180,5.5,0,6,Delivered
+INV-11613,2026-11-14,South,Wholesale,P203,126,3.7,0,2,Delivered
+INV-11614,2026-11-26,South,Retail,P302,16,4.5,0.05,0,Delivered
+INV-11615,2026-11-25,West,Wholesale,P202,158,4.6,0.05,4,Delivered
+INV-11616,2026-11-18,North, wholesale, p101 ,106,5.5,0.05,6,Delivered
+INV-11617,2026-11-06,East,Retail,P203,64,3.7,0.05,1,Delivered
+INV-11618,2026-11-20,North,Retail,P201,45,2.8,0,6,Delivered
+INV-11619,2026-11-23,South,Online,P102,90,6.8,0,2,Delivered
+INV-11620,2026-11-19,East,Retail,P302,54,4.5,0.08,0,Delivered
+INV-11621,2026-11-23,North,Retail,P203,31,3.7,0.03,0,Delivered
+INV-11622,2026-11-27,East,Retail,P303,105,3.9,0,0,Delivered
+INV-11623,2026-11-24,South,Wholesale,P302,122,4.5,0.08,4,Delivered
+INV-11624,2026-11-24,South,Retail,P303,56,3.9,0.05,0,Delivered
+INV-11625,2026-11-11, NORTH ,Online,P302,52,4.5,0.03,0,Delivered
+INV-11626,2026-11-17,East,Retail,P201,47,2.8,0.03,2,Delivered
+INV-11627,2026-11-28,West,Retail,P303,90,3.9,0.03,1,Delivered
+INV-11628,2026-11-12,East,Retail,P102,26,6.8,0.03,1,Delivered
+INV-11629,2026-11-14,West,Retail,P303,22,3.9,0.08,0,Delivered
+INV-11630,2026-11-09,North,Retail,P302,78,4.5,0.03,6,Delivered
+INV-11631,2026-11-26,West,Wholesale,P202,154,4.6,0.05,2,Delivered
+INV-11632,2026-11-16,North,Retail,P201,14,2.8,0.05,0,Delivered
+INV-11633,2026-11-12,North, retail,P101,38,5.5,0.08,0,Delivered
+INV-11634,2026-11-28,South,Retail,P302,54,4.5,0.03,0,Delivered
+INV-11635,2026-11-15,North,Retail, p303 ,108,3.9,0,0,Delivered
+INV-11636,2026-11-27,East,Wholesale,P101,44,5.5,0.05,2,Delivered
+INV-11637,2026-11-10,West,Retail,P301,89,4.4,0.03,0,Delivered
+INV-11638,2026-11-03,South,Online,P303,56,3.9,0.05,0,Delivered
+INV-11639,2026-11-14, EAST ,Wholesale,P201,80,2.8,0.03,6,Delivered
+INV-11640,2026-11-01,East,Retail,P102,84,6.8,0.05,0,Delivered
+INV-11641,2026-11-22,East,Wholesale,P302,106,4.5,0,6,Delivered
+INV-11642,2026-11-11,North,Wholesale,P101,152,5.5,0,0,Delivered
+INV-11643,2026-11-06,West,Wholesale,P101,186,5.5,0,0,Delivered
+INV-11644,2026-11-17,South,Retail,P102,99,6.8,0,1,Delivered
+INV-11645,2026-11-11,South,Retail,P301,23,4.4,0.05,6,Delivered
+INV-11646,2026-11-16,West,Retail,P201,46,2.8,0.03,0,Delivered
+INV-11647,2026-11-10,North,Wholesale,P103,26,6.2,0.03,4,Delivered
+INV-11648,2026-11-18,North,Wholesale,P101,202,5.5,0.08,2,Delivered
+INV-11649,2026-11-23,South,Retail,P103,55,6.2,0.08,0,Delivered
+INV-11650,2026-11-15,South, retail,P303,87,3.9,0,0,Delivered
+INV-11651,2026-12-08,East,Online,P102,82,6.8,0.08,2,Delivered
+INV-11652,2026-12-25,East,Retail,P102,19,6.8,0,1,Delivered
+INV-11653,2026-12-23, EAST ,Retail,P303,106,3.9,0.05,1,Delivered
+INV-11654,2026-12-15,North,Wholesale, p202 ,42,4.6,0.08,0,Delivered
+INV-11655,2026-12-02,East,Wholesale,P203,44,3.7,0,0,Delivered
+INV-11656,2026-12-25,North,Retail,P302,66,4.5,0.05,2,Delivered
+INV-11657,2026-12-27,South,Online,P301,50,4.4,0.05,1,Delivered
+INV-11658,2026-12-15,South,Wholesale,P301,164,4.4,0.03,0,Delivered
+INV-11659,2026-12-24,South,Wholesale,P203,146,3.7,0.05,1,Delivered
+INV-11660,2026-12-21,East,Retail,P303,91,3.9,0.05,0,Delivered
+INV-11661,2026-12-15,South,Online,P103,56,6.2,0.03,0,Delivered
+INV-11662,2026-12-27,North,Retail,P202,52,4.6,0.05,6,Delivered
+INV-11663,2026-12-24,South,Wholesale,P103,70,6.2,0.03,2,Delivered
+INV-11664,2026-12-19,West,Wholesale,P103,148,6.2,0,6,Delivered
+INV-11665,2026-12-05,West,Retail,P302,69,4.5,0.08,0,Delivered
+INV-11666,2026-12-11,North,Wholesale,P302,140,4.5,0.08,4,Delivered
+INV-11667,2026-12-16, SOUTH , wholesale,P302,30,4.5,0.03,0,Delivered
+INV-11668,2026-12-15,East,Wholesale,P101,164,5.5,0.05,0,Delivered
+INV-11669,2026-12-25,North,Wholesale,P103,180,6.2,0,0,Delivered
+INV-11670,2026-12-11,West,Retail,P201,66,2.8,0,0,Delivered
+INV-11671,2026-12-10,East,Wholesale,P202,176,4.6,0,0,Delivered
+INV-11672,2026-12-06,East,Retail,P301,77,4.4,0.05,0,Delivered
+INV-11673,2026-12-22,North,Retail, p301 ,21,4.4,0,0,Delivered
+INV-11674,2026-12-06,East,Retail,P301,20,4.4,0.08,2,Delivered
+INV-11675,2026-12-07,South,Retail,P103,49,6.2,0,6,Delivered
+INV-11676,2026-12-23,East,Retail,P103,71,6.2,0.03,2,Delivered
+INV-11677,2026-12-13,South,Wholesale,P301,72,4.4,0,0,Delivered
+INV-11678,2026-12-14,East,Retail,P103,65,6.2,0.05,1,Delivered
+INV-11679,2026-12-07,South,Retail,P201,40,2.8,0,0,Delivered
+INV-11680,2026-12-14,North,Retail,P201,16,2.8,0.03,1,Delivered
+INV-11681,2026-12-20, SOUTH ,Retail,P303,28,3.9,0.03,2,Delivered
+INV-11682,2026-12-15,North,Retail,P303,22,3.9,0.03,2,Delivered
+INV-11683,2026-12-19,South,Retail,P202,57,4.6,0.08,0,Delivered
+INV-11684,2026-12-20,North, retail,P102,23,6.8,0.03,1,Delivered
+INV-11685,2026-12-25,East,Wholesale,P203,102,3.7,0.08,1,Delivered
+INV-11686,2026-12-09,North,Online,P103,45,6.2,0,0,Delivered
+INV-11687,2026-12-06,West,Retail,P301,40,4.4,0,0,Delivered
+INV-11688,2026-12-28,East,Retail,P202,30,4.6,0.05,0,Delivered
+INV-11689,2026-12-10,East,Wholesale,P301,162,4.4,0,0,Delivered
+INV-11690,2026-12-20,North,Retail,P201,25,2.8,0,0,Delivered
+INV-11691,2026-12-06,West,Online,P301,53,4.4,0.03,1,Delivered
+INV-11692,2026-12-01,West,Retail, p201 ,59,2.8,0.08,1,Delivered
+INV-11693,2026-12-04,West,Retail,P201,12,2.8,0.03,2,Delivered
+INV-11694,2026-12-14,South,Retail,P301,24,4.4,0,2,Delivered
+INV-11695,2026-12-10, WEST ,Wholesale,P301,60,4.4,0.08,0,Delivered
+INV-11696,2026-12-09,East,Wholesale,P303,62,3.9,0.03,4,Delivered
+INV-11697,2026-12-12,North,Retail,P103,81,6.2,0.03,0,Delivered
+INV-11698,2026-12-11,South,Online,P101,84,5.5,0.03,0,Delivered
+INV-11699,2026-12-13,West,Retail,P303,47,3.9,0.05,0,Delivered
+INV-11700,2026-12-23,South,Retail,P102,37,6.8,0.08,1,Delivered
+INV-11701,2026-12-02,East, retail,P302,24,4.5,0.05,0,Delivered
+INV-11702,2026-12-02,North,Retail,P301,99,4.4,0.08,1,Delivered
+INV-11703,2026-12-24,West,Wholesale,P103,156,6.2,0.03,1,Delivered
+INV-11704,2026-12-16,East,Retail,P201,18,2.8,0.08,1,Delivered
+INV-11705,2026-12-18,North,Retail,P203,105,3.7,0,6,Delivered
+INV-11706,2026-12-25,West,Retail,P203,86,3.7,0.08,4,Delivered
+INV-11707,2026-12-12,East,Retail,P202,71,4.6,0,2,Delivered
+INV-11708,2026-12-09,East,Online,P102,48,6.8,0.08,1,Delivered
+INV-11709,2026-12-19, NORTH ,Retail,P101,85,5.5,0.05,4,Delivered
+INV-11710,2026-12-12,South,Wholesale,P101,190,5.5,0.03,1,Delivered
+INV-11711,2026-12-12,North,Retail, p302 ,102,4.5,0.08,0,Delivered
+INV-11712,2026-12-28,South,Online,P202,109,4.6,0.03,2,Delivered
+INV-11713,2026-12-10,West,Wholesale,P303,64,3.9,0,0,Delivered
+INV-11714,2026-12-27,South,Retail,P301,92,4.4,0.08,0,Delivered
+INV-11715,2026-12-15,North,Retail,P103,88,6.2,0.03,0,Delivered
+INV-11716,2026-12-15,South,Retail,P301,100,4.4,0.03,1,Delivered
+INV-11717,2026-12-05,South,Retail,P102,84,6.8,0,1,Delivered
+INV-11718,2026-12-07,East, wholesale,P102,102,6.8,0.05,1,Delivered
+INV-11719,2026-12-15,North,Online,P103,76,6.2,0.03,0,Delivered
+INV-11720,2026-12-04,South,Retail,P302,104,4.5,0.08,0,Delivered
+INV-11721,2026-12-20,North,Retail,P301,75,4.4,0,4,Delivered
+INV-11722,2026-12-04,North,Wholesale,P202,116,4.6,0.03,0,Delivered
+INV-11723,2026-12-27, SOUTH ,Retail,P303,61,3.9,0.05,1,Cancelled
+INV-11724,2026-12-06,East,Retail,P303,105,3.9,0,1,Delivered
+INV-11725,2026-12-15,North,Retail,P201,16,2.8,0.03,0,Delivered
+INV-11726,2026-12-02,South,Retail,P103,104,6.2,0.05,2,Delivered
+INV-11727,2026-12-01,West,Wholesale,P201,184,2.8,0.03,0,Delivered
+INV-11728,2026-12-20,East,Wholesale,P301,150,4.4,0.08,4,Delivered
+INV-11729,2026-12-22,West,Retail,P102,65,6.8,0.08,0,Delivered
+INV-11730,2026-12-26,South,Online, p103 ,99,6.2,0.03,2,Delivered
+INV-11731,2026-12-09,North,Retail,P201,57,2.8,0.08,6,Delivered
+INV-11732,2026-12-28,West,Online,P202,35,4.6,0,2,Delivered
+INV-11733,2026-12-11,North,Retail,P302,45,4.5,0.05,0,Delivered
+INV-11734,2026-12-17,North,Wholesale,P303,178,3.9,0.08,0,Delivered
+INV-11735,2026-12-14,South, retail,P202,83,4.6,0,0,Delivered
+INV-11736,2026-12-06,West,Retail,P302,60,4.5,0.08,0,Delivered
+INV-11737,2026-12-16, NORTH ,Retail,P202,62,4.6,0.05,1,Delivered
+INV-11738,2026-12-02,South,Wholesale,P203,176,3.7,0.05,0,Delivered
+INV-11739,2026-12-11,West,Online,P101,21,5.5,0.08,0,Delivered
+INV-11740,2026-12-02,East,Retail,P201,27,2.8,0.03,2,Delivered
+INV-11741,2026-12-02,North,Online,P301,55,4.4,0,0,Delivered
+INV-11742,2026-12-06,West,Retail,P101,70,5.5,0.08,0,Delivered
+INV-11743,2026-12-01,North,Retail,P103,24,6.2,0.05,2,Delivered
+INV-11744,2026-12-11,North,Retail,P301,13,4.4,0.08,0,Delivered
+INV-11745,2026-12-20,East,Retail,P202,61,4.6,0.05,2,Delivered
+INV-11746,2026-12-09,North,Online,P302,80,4.5,0.03,2,Delivered
+INV-11747,2026-12-03,South,Wholesale,P301,70,4.4,0.08,0,Delivered
+INV-11748,2026-12-25,West,Retail,P202,94,4.6,0,0,Delivered
+INV-11749,2026-12-14,East,Wholesale, p203 ,186,3.7,0.03,0,Delivered
+INV-11750,2026-12-15,South,Retail,P103,18,6.2,0.05,0,Delivered
+INV-11751,2026-12-28, SOUTH ,Retail,P301,94,4.4,0,0,Delivered
+INV-11752,2026-12-16,West, retail,P201,13,2.8,0.05,6,Delivered
+INV-11753,2026-12-06,North,Retail,P103,23,6.2,0,1,Delivered
+INV-11754,2026-12-19,South,Wholesale,P101,72,5.5,0.05,0,Delivered
+INV-11755,2026-12-17,South,Retail,P203,78,3.7,0.05,0,Delivered
+INV-11756,2026-12-21,South,Wholesale,P102,146,6.8,0,1,Delivered
+INV-11757,2026-12-04,North,Retail,P201,106,2.8,0.03,0,Delivered
+INV-11758,2026-12-04,East,Retail,P101,28,5.5,0,0,Delivered
+INV-11759,2026-12-01,East,Retail,P102,32,6.8,0.05,1,Delivered
+INV-11760,2026-12-17,South,Retail,P203,66,3.7,0,0,Delivered
+INV-11761,2026-12-05,East,Retail,P203,39,3.7,0.05,0,Delivered
+INV-11762,2026-12-27,East,Retail,P202,102,4.6,0.08,4,Delivered
+INV-11763,2026-12-25,North,Retail,P201,76,2.8,0.05,0,Delivered
+INV-11764,2026-12-17,East,Retail,P202,38,4.6,0.08,2,Delivered
+INV-11765,2026-12-28, SOUTH ,Retail,P101,48,5.5,0.05,6,Delivered
+INV-11766,2026-12-03,East,Wholesale,P201,110,2.8,0.08,2,Delivered
+INV-11767,2026-12-10,North,Retail,P303,37,3.9,0.05,2,Delivered
+INV-11768,2026-12-07,North,Retail, p103 ,13,6.2,0.05,1,Delivered
+INV-11769,2026-12-27,East, retail,P202,59,4.6,0,4,Delivered
+INV-11770,2026-12-01,North,Wholesale,P303,36,3.9,0.08,2,Delivered
+INV-11771,2026-12-05,North,Retail,P303,38,3.9,0.08,0,Delivered
+INV-11772,2026-12-12,South,Wholesale,P101,34,5.5,0,0,Delivered
+INV-11773,2026-12-13,East,Retail,P203,23,3.7,0.03,2,Delivered
+INV-11774,2026-12-02,South,Retail,P303,58,3.9,0.03,0,Delivered
+INV-11775,2026-12-03,East,Retail,P203,40,3.7,0.05,1,Delivered
+INV-11776,2026-12-23,East,Retail,P303,98,3.9,0.05,0,Delivered
+INV-11777,2026-12-26,South,Retail,P202,86,4.6,0,0,Delivered
+INV-11778,2026-12-04,West,Wholesale,P301,32,4.4,0.05,0,Delivered
+INV-11779,2026-12-05, NORTH ,Retail,P202,44,4.6,0.05,4,Delivered
+INV-11780,2026-12-24,North,Wholesale,P102,62,6.8,0.05,1,Delivered
+INV-11781,2026-12-23,East,Retail,P301,16,4.4,0.05,0,Delivered
+INV-11782,2026-12-27,East,Retail,P103,86,6.2,0.08,0,Delivered
+INV-11783,2026-12-07,South,Wholesale,P203,48,3.7,0.03,2,Delivered
+INV-11784,2026-12-20,South,Retail,P102,47,6.8,0,0,Delivered
+INV-11785,2026-12-01,South,Retail,P101,43,5.5,0.05,2,Delivered
+INV-11786,2026-12-20,South, wholesale,P301,62,4.4,0.05,2,Delivered
+INV-11787,2026-12-27,East,Retail, p302 ,104,4.5,0,2,Delivered
+INV-11788,2026-12-20,South,Retail,P201,85,2.8,0.03,1,Delivered
+INV-11789,2026-12-10,North,Retail,P102,60,6.8,0.03,1,Delivered
+INV-11790,2026-12-05,South,Retail,P201,92,2.8,0.08,1,Delivered
+INV-11791,2026-12-09,South,Retail,P303,109,3.9,0,1,Delivered
+INV-11792,2026-12-22,North,Retail,P203,52,3.7,0,0,Delivered
+INV-11793,2026-12-02, NORTH ,Wholesale,P201,126,2.8,0.03,2,Delivered
+INV-11794,2026-12-28,South,Online,P103,27,6.2,0,0,Delivered
+INV-11795,2026-12-22,West,Wholesale,P201,122,2.8,0,0,Delivered
+INV-11796,2026-12-18,North,Wholesale,P101,132,5.5,0.03,0,Delivered
+INV-11797,2026-12-11,North,Wholesale,P102,214,6.8,0.08,0,Delivered
+INV-11798,2026-12-24,North,Retail,P303,84,3.9,0,0,Delivered
+INV-11799,2026-12-02,East,Retail,P302,16,4.5,0,0,Delivered
+INV-11800,2026-12-26,East,Online,P103,98,6.2,0.08,0,Delivered
+INV-10051,2026-01-21,North,Online,P202,88,4.6,0.03,0,Delivered
+INV-10118,2026-01-15,East,Retail,P201,94,2.8,0.03,4,Delivered
+INV-10185,2026-02-23,South,Retail,P301,22,4.4,0.05,1,Delivered
+INV-10252,2026-02-14,East,Retail,P303,66,3.9,0.03,0,Delivered
+INV-10319,2026-03-15,East,Wholesale,P301,58,4.4,0.05,1,Delivered
+INV-10386,2026-03-06,South,Retail,P303,17,3.9,0.03,0,Delivered
+INV-10453,2026-04-24,North,Retail,P201,22,2.8,0.05,4,Delivered
+INV-10520,2026-04-01,East,Retail,P303,73,3.9,0,1,Delivered
+INV-10587,2026-04-11,West,Wholesale,P203,186,3.7,0.08,6,Delivered
+INV-10654,2026-05-24,South,Online,P103,86,6.2,0.05,6,Delivered
+INV-10721,2026-05-06,South,Wholesale,P203,200,3.7,0.03,0,Delivered
+INV-10788,2026-06-24,South,Retail,P202,51,4.6,0.05,1,Delivered
+INV-10855,2026-06-23, SOUTH ,Retail,P301,53,4.4,0.08,0,Delivered
+INV-10922,2026-07-22,East,Wholesale,P303,64,3.9,0.05,0,Delivered
+INV-10989,2026-07-22,West,Retail, p203 ,102,3.7,0.05,4,Delivered
+INV-11056,2026-08-20,East,Retail,P302,106,4.5,0.03,0,Delivered
+INV-11123,2026-08-23,North, wholesale,P101,50,5.5,0,1,Delivered
+INV-11190,2026-08-08,West,Wholesale,P102,46,6.8,0.05,1,Delivered
+INV-11257,2026-09-01,South,Retail,P203,102,3.7,0.05,0,Delivered
+INV-11324,2026-09-15,South,Retail,P201,98,2.8,0,2,Delivered
+INV-11391,2026-10-17,East,Wholesale,P202,86,4.6,0.08,0,Delivered
+ERR-001,2026-01-23, NORTH ,Retail,P103,N/A,6.2,0.03,0,Delivered
+ERR-002,2026-01-04,West,Retail,P999,42,6.2,0.08,0,Delivered
+ERR-003,bad-date,North,Wholesale,P101,162,5.5,0.08,6,Delivered
+ERR-004,2026-02-01,South,Retail,P101,87,5.5,0.05,999,Delivered
+ERR-005,2026-03-09,North,Wholesale,P102,N/A,6.8,0.05,0,Delivered
+ERR-006,2026-03-14,South,Wholesale,P999,28,4.4,0.05,1,Delivered
+ERR-007,bad-date,North,Retail,P301,91,4.4,0,2,Delivered
+ERR-008,2026-05-25, SOUTH ,Retail,P202,33,4.6,0.08,999,Delivered

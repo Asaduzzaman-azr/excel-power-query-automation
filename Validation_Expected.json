@@ -1,0 +1,29 @@
+{
+  "raw_rows": 1829,
+  "accepted": 1785,
+  "duplicates": 21,
+  "cancelled": 15,
+  "review": 8,
+  "net_sales": 625500.27,
+  "target": 643440.0,
+  "return_value": 9472.6,
+  "units": 139636,
+  "test_row": [
+    "INV-REFRESH-01",
+    "2026-12-28",
+    "North",
+    "Retail",
+    "P101",
+    20,
+    5.5,
+    0.05,
+    1,
+    "Delivered"
+  ],
+  "expected_after_refresh": {
+    "accepted": 1786,
+    "net_sales": 625604.77,
+    "return_value": 9477.83,
+    "raw_rows": 1830
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "environment": "Windows desktop Excel, native Power Query",
+  "source": "Fictional sales records",
+  "baseline": {
+    "raw_rows": 1829,
+    "accepted": 1785,
+    "duplicates": 21,
+    "cancelled": 15,
+    "review": 8,
+    "net_sales": 625500.27,
+    "return_value": 9472.6,
+    "sales_target": 643440
+  },
+  "append_refresh": {
+    "raw_rows": 1830,
+    "accepted": 1786,
+    "net_sales": 625604.77,
+    "return_value": 9477.83
+  },
+  "rollback": "PASS",
+  "rounding": "Power Query Number.Round, 2 decimals, AwayFromZero; independent Decimal ROUND_HALF_UP matched native result; supersedes original snapshot totals.",
+  "screen_recording": "Not captured; Windows screen-control timeout."
+}
